@@ -7,4 +7,5 @@ Comments/Corrections/Additions very welcome.
 * [[Installation|Installation]]
 * [[Release History|Release History]]
 * [[Conceptual Overview|Conceptual Overview]]
-* [[Defining Control Surface capabilities (MST Files)|Defining Control Surface capabilities]]
+* [[Defining Control Surface Capabilities (MST Files)|Defining Control Surface Capabilities]]
+* [[Defining Control Surface Behaviour|Defining Control Surface Behaviour]]
