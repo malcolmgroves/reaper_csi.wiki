@@ -4,6 +4,6 @@ This is not aimed at being exhaustive documentation. More that right now, figuri
 
 Comments/Corrections/Additions very welcome. 
 
-* [Installation]
-* [Conceptual Overview]
-* [Defining Control Surface capabilities (MST Files)]
+* [[Installation|Installation]]
+* [[Conceptual Overview|Conceptual Overview]]
+* [[Defining Control Surface capabilities (MST Files)|Defining Control Surface capabilities]]
