@@ -4,9 +4,13 @@
 ## Faders
 
 * Fader7Bit
-* Fader7BitFB
+* Fader7BitFB    
+    ````Fader1 Fader14BitFB e0 7f 7f  e0 00 00````
+    
 * Fader14Bit 
-* Fader14BitFB
+* Fader14BitFB    
+    ````Fader1 Fader14BitFB e0 7f 7f  e0 00 00````
+    
 
 ## Buttons
 * Press    
