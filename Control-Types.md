@@ -5,7 +5,7 @@
 
 * Fader7Bit
 * Fader7BitFB    
-    ````Fader1 Fader14BitFB e0 7f 7f  e0 00 00````
+    ````Fader1 Fader7BitFB e0 7f 7f  e0 00 00````
     
 * Fader14Bit 
 * Fader14BitFB    
