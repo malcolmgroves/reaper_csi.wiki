@@ -2,6 +2,16 @@
 
 ## Built-in Actions
 
+### Transport
+* Play
+* Stop
+* Rewind
+* FastForward
+* Record
+
+### Master Track
+* MasterTrackVolume
+
 ### Tracks
 * TrackPan
 * TrackSelect
@@ -9,17 +19,43 @@
 * TrackVolume
 * TrackSolo
 * TrackMute
-* TrackBank
-* TrackCycle
+* TrackRangeSelect
+* TrackRecordArm
+* TrackOutputMeter
+* TrackNameDisplay
+* TrackPanDisplay
+* TrackVolumeDisplay
 
 ### Track Sends
 * TrackSendVolume
 * TrackSendMute
-* TrackSendBank
-
 
 ### FX
 * MapSingleFXToWidgetsForTrack
+* MapTrackAndFXToWidgets
+* SetShowFXWindows
+
+### Banking
+* TrackBank
+* TrackSendBank
+* PinSelectedTracks
+* UnpinSelectedTracks
+
+### Paging
+* NextPage
+
+## Modifiers
+* Shift
+* Hold
+* Option
+
+### Unknown
+* CycleTimeline
+* SetScrollLink
+* TrackCycle
+* TrackTouchControlled
+* TrackTouch
+* TimeDisplay
 
 ## Reaper Actions
 ```
