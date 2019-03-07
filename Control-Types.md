@@ -25,3 +25,18 @@
 * PressReleaseFB
 
 ## Encoders
+* Encoder
+* EncoderFB
+
+## Widgets
+* GainReductionMeter
+* VUMeter
+* MCUDisplayUpper
+* MCUDisplayLower
+* MCUTimeDisplay
+* MCUVUMeter
+* MCUXTDisplayUpper
+* MCUXTDisplayLower
+* C4DisplayUpper
+* C4DisplayLower
+
