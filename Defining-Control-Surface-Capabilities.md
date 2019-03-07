@@ -21,9 +21,9 @@ UserButton4 PressReleaseFB 90 33 7f  90 33 00
 ```    
 
 You can see on each line we're specifying: 
-* a name for the control. 
-* a type 
-* whatever arguments expected by the type, but in this example, they are midi message values expressed in hex (eg. 90 30 7f)
+* a name for the control, eg. Fader1, UserButton1, etc 
+* a type, eg. [[Fader14BitFB]], [[PressReleaseFB]], etc
+* whatever arguments are expected by the type, but in this example, they are midi message values expressed in hex (eg. 90 30 7f)
 
 The [[Control Reference]] will give you more details on the types and arguments expected. 
 
