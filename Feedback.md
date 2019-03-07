@@ -1,6 +1,6 @@
 Several control types have support for feedback. These include [[PressFB]], [[PressReleaseFB]], [[Fader7BitFB]] and others. 
 
-What this means conceptually is that the control has the ability to display it's status on the surface, often through light(s) or its physical position (in the case of say a motorised fader).
+What this means conceptually is that the control has the ability to display its status on the surface, often through light(s) or its physical position (in the case of say a motorised fader).
 
 It is important to understand how this works in practise.
 
