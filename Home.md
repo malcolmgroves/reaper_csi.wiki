@@ -14,6 +14,7 @@ Also note, CSI is currently in pre-alpha release, and as such, the syntax of the
   * [[Controlling Reaper]]
   * [[Controlling Plugins]]
   * [[Action Reference]]
+  * [[Modifiers]]
   * [[Invoking Multiple Actions]]
 * Examples
   * [Examples that come with the pre-alpha download](https://stash.reaper.fm/v/33037/CSI%20pre%20alpha.zip)
