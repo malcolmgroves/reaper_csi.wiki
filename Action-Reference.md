@@ -56,8 +56,13 @@
 
 ## Modifiers
 * [[Shift|Modifiers]]
-* [[Hold|Modifiers]]
 * [[Option|Modifiers]]
+* [[Control|Modifiers]]
+* [[Alt|Modifiers]]
+* [[Hold|Modifiers]]
+* [[Toggle|Modifiers]]
+* [[Invert|Modifiers]]
+
 
 ## Reaper Actions
 ```    
