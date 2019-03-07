@@ -7,7 +7,7 @@ It is important to understand how this works in practise.
 Let's say we have a button defined in our [[MST file|Defining Control Surface Capabilities]] that has an LED light to indicate its status.    
 ```UpperButton1 PressFB 90 20 7f  90 20 00```
 
-Then in our [[AXT file]], we bind it to our [[TrackMute]] action.     
+Then in our [[AXT file|Defining Control Surface Behaviour]], we bind it to our [[TrackMute]] action.     
 ```UpperButton1 TrackMute```
 
 Here's the best case flow of what happens when we press the button on the surface:
