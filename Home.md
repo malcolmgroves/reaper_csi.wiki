@@ -10,7 +10,9 @@ Comments/Corrections/Additions very welcome.
 * [[Defining Control Surface Capabilities]]
   * [[Control Types]]
   * [[Feedback]]
-* [[Defining Control Surface Behaviour|Defining Control Surface Behaviour]]
+* [[Defining Control Surface Behaviour]]
+  * [[Controlling Reaper]]
+  * [[Controlling Plugins]]
   * [[Action Reference]]
   * [[Invoking Multiple Actions]]
 * Examples
