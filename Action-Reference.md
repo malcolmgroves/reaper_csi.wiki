@@ -3,23 +3,23 @@
 ## Built-in Actions
 
 ### Tracks
-####TrackPan
-TrackSelect
-TrackUniqueSelect
-TrackVolume
-TrackSolo
-TrackMute
-TrackBank
-TrackCycle
+* TrackPan
+* TrackSelect
+* TrackUniqueSelect
+* TrackVolume
+* TrackSolo
+* TrackMute
+* TrackBank
+* TrackCycle
 
 ### Track Sends
-TrackSendVolume
-TrackSendMute
-TrackSendBank
+* TrackSendVolume
+* TrackSendMute
+* TrackSendBank
 
 
 ### FX
-MapSingleFXToWidgetsForTrack
+* MapSingleFXToWidgetsForTrack
 
 ## Reaper Actions
 ```
