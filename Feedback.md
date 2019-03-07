@@ -21,6 +21,6 @@ At some point in the future, the track becomes unmuted (either by pressing the b
 
 * CSI sends the 90 20 00 message back to the surface, instructing it to turn the light off
 
-##Note:
+## Note:
 * It's important to understand it's not the surface deciding when to turn the light on or off. It's doing it in response to a message from CSI. We don't want the surface managing the state of the buttons, that responsibility belongs to Reaper/CSI.
 * Also notice that the first message given as an argument is performing double duty here. The first argument is both the message received by CSI to indicate the button has been pressed, and also the message sent back to the surface requesting it to show feedback for the ON state (eg. turn the light on). The second argument is the message sent back to the surface requesting it to show feedback for the OFF state (eg. turn the light off)
