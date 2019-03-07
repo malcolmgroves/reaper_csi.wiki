@@ -22,3 +22,6 @@ The zip file that contains the files includes some basic install info in a READM
 17. While still in Options|Preferences, go to MIDI Devices and make sure the Surfaces you wish to use with CSI are Disabled for both Input and Output. 
 
 Back on the main Reaper window, you should now be able to turn a knob, push a button or move a fader and see the MIDI In window pop up to show you the message received by CSI. If so, we're now ready to start [[defining our control surface capabilities|Defining Control Surface Capabilities]] 
+
+## Notes:
+* The information entered in steps 9 through 15 are stored in CSI.ini in your CSI folder. Once you're comfortable, it's sometimes easier to edit this information directly in this file. 
