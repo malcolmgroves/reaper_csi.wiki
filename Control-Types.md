@@ -7,19 +7,13 @@
 * [[Fader7BitFB|Fader7BitFB]]    
 * [[Fader14Bit|Fader14Bit]] 
 * [[Fader14BitFB|Fader14BitFB]]    
-    ````Fader1 Fader14BitFB e0 7f 7f  e0 00 00````
+
     
 
 ## Buttons
 * [[Press|Press]]    
-    Takes one argument, which is the message that will be sent on click of the control, eg:    
-    ````RotaryPushG41 Press 90 18 7f````    
-    
 * [[PressFB|PressFB]]
 * [[PressRelease|PressRelease]]    
-    Takes two arguments, the messages that will be sent on click and on release of the control, eg:    
-    ````UpperButton1 PressRelease 90 20 7f  90 20 00````    
-    
 * [[PressReleaseFB|PressReleaseFB]]
 
 ## Encoders
