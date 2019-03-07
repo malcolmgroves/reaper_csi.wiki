@@ -4,60 +4,60 @@
 
 ### Transport
 * [[Play]]
-* [[Stop
-* [[Rewind
-* [[FastForward
-* [[Record
+* [[Stop]]
+* [[Rewind]]
+* [[FastForward]]
+* [[Record]]
 
 ### Master Track
-* [[MasterTrackVolume
+* [[MasterTrackVolume]]
 
 ### Tracks
-* [[TrackPan
-* [[TrackSelect
-* [[TrackUniqueSelect
-* [[TrackVolume
-* [[TrackSolo
-* [[TrackMute
-* [[TrackRangeSelect
-* [[TrackRecordArm
-* [[TrackOutputMeter
-* [[TrackNameDisplay
-* [[TrackPanDisplay
-* [[TrackVolumeDisplay
+* [[TrackPan]]
+* [[TrackSelect]]
+* [[TrackUniqueSelect]]
+* [[TrackVolume]]
+* [[TrackSolo]]
+* [[TrackMute]]
+* [[TrackRangeSelect]]
+* [[TrackRecordArm]]
+* [[TrackOutputMeter]]
+* [[TrackNameDisplay]]
+* [[TrackPanDisplay]]
+* [[TrackVolumeDisplay]]
 
 ### Track Sends
-* [[TrackSendVolume
-* [[TrackSendMute
+* [[TrackSendVolume]]
+* [[TrackSendMute]]
 
 ### FX
-* [[MapSingleFXToWidgetsForTrack
-* [[MapTrackAndFXToWidgets
-* [[SetShowFXWindows
+* [[MapSingleFXToWidgetsForTrack]]
+* [[MapTrackAndFXToWidgets]]
+* [[SetShowFXWindows]]
 
 ### Banking
-* [[TrackBank
-* [[TrackSendBank
-* [[PinSelectedTracks
-* [[UnpinSelectedTracks
+* [[TrackBank]]
+* [[TrackSendBank]]
+* [[PinSelectedTracks]]
+* [[UnpinSelectedTracks]]
 
 ### Paging
-* [[GoPage
-* [[NextPage
+* [[GoPage]]
+* [[NextPage]]
 
 ## Modifiers
-* [[Shift
-* [[Hold
-* [[Option
+* [[Shift]]
+* [[Hold]]
+* [[Option]]
 
 ### Unknown
-* [[CycleTimeline
-* [[CycleTimeDisplayModes
-* [[SetScrollLink
-* [[TrackCycle
-* [[TrackTouchControlled
-* [[TrackTouch
-* [[TimeDisplay
+* [[CycleTimeline]]
+* [[CycleTimeDisplayModes]]
+* [[SetScrollLink]]
+* [[TrackCycle]]
+* [[TrackTouchControlled]]
+* [[TrackTouch]]
+* [[TimeDisplay]]
 
 ## Reaper Actions
 ```    
