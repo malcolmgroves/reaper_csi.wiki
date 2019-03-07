@@ -20,3 +20,5 @@ The zip file that contains the files includes some basic install info in a READM
 15. At this point you don't need to worry about the templates, best bet is to set them all as "MCU".
 16. "OK" everything
 17. While still in Options|Preferences, go to MIDI Devices and make sure the Surfaces you wish to use with CSI are Disabled for both Input and Output. 
+
+Back on the main Reaper window, you should now be able to turn a knob, push a button or move a fader and see the MIDI In window pop up to show you the message received by CSI. If so, we're now ready to start [[defining our control surface capabilities|Defining Control Surface Capabilities]] 
