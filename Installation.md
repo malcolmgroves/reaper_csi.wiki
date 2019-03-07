@@ -1,7 +1,7 @@
 The zip file that contains the files includes some basic install info in a README, but I've expanded this page based on posts in the forum:
 
 
-1. Find the Reaper resource path by running the Reaper Action: Show REAPER resource path in finder (or Windows equivalent). This is important as the folder may be different between installs, Portable, installs, etc.
+1. Find the Reaper resource path by running the Reaper Action: Show REAPER resource path in finder (or Windows equivalent). This is important as the folder may be different between different installs, Portable installs, etc.
 2. Put the CSI folder in the Reaper resource path.
 3. This step depends on your Operating System: 
    * On Mac, put the reaper_csurf_integrator.dylib in the folder named UserPlugins in the Reaper resource path (the one you found by running the action above).
