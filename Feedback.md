@@ -5,7 +5,7 @@ What this means conceptually is that the control has the ability to display its 
 It is important to understand how this works in practise.
 
 Let's say we have a button defined in our [[MST file]] that has an LED light to indicate its status.    
-```UpperButton1 PressReleaseFB 90 20 7f  90 20 00```
+```UpperButton1 PressFB 90 20 7f  90 20 00```
 
 Then in our [[AXT file]], we bind it to our [[TrackMute]] action.     
 ```UpperButton1 TrackMute```
@@ -21,4 +21,6 @@ At some point in the future, the track becomes unmuted (either by pressing the b
 
 * CSI sends the 90 20 00 message back to the surface, instructing it to turn the light off
 
-The important thing to note here, is it's not the surface deciding when to turn the light on or off. It's doing it in response to a message from CSI. We don't want the surface managing the state of the buttons, that responsibility belongs to Reaper/CSI.
+##Note:
+* It's important to understand it's not the surface deciding when to turn the light on or off. It's doing it in response to a message from CSI. We don't want the surface managing the state of the buttons, that responsibility belongs to Reaper/CSI.
+* Also notice that the first message given as an argument is performing double duty here. The first argument is both the message received by CSI to indicate the button has been pressed, and also the message sent back to the surface requesting it to show feedback for the ON state (eg. turn the light on). The second argument is the message sent back to the surface requesting it to show feedback for the OFF state (eg. turn the light off)
