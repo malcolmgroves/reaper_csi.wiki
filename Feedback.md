@@ -4,7 +4,7 @@ What this means conceptually is that the control has the ability to display its 
 
 It is important to understand how this works in practise.
 
-Let's say we have a button defined in our [[MST file]] that has an LED light to indicate its status.    
+Let's say we have a button defined in our [[MST file|Defining Control Surface Capabilities]] that has an LED light to indicate its status.    
 ```UpperButton1 PressFB 90 20 7f  90 20 00```
 
 Then in our [[AXT file]], we bind it to our [[TrackMute]] action.     
