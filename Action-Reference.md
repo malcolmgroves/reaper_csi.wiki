@@ -45,11 +45,6 @@
 * [[GoPage]]
 * [[NextPage]]
 
-## Modifiers
-* [[Shift]]
-* [[Hold]]
-* [[Option]]
-
 ### Unknown
 * [[CycleTimeline]]
 * [[CycleTimeDisplayModes]]
@@ -58,6 +53,11 @@
 * [[TrackTouchControlled]]
 * [[TrackTouch]]
 * [[TimeDisplay]]
+
+## Modifiers
+* [[Shift]]
+* [[Hold]]
+* [[Option]]
 
 ## Reaper Actions
 ```    
