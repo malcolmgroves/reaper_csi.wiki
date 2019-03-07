@@ -6,7 +6,7 @@ The zip file that contains the files includes some basic install info in a READM
 3. This step depends on your Operating System: 
    * On Mac, put the reaper_csurf_integrator.dylib in the folder named UserPlugins in the Reaper resource path (the one you found by running the action above).
    * On PC, the dll in — Program Files\Reaper 4 (x64)\Plugins\ for 64 bit or the equivalent for 32 bit. Make sure you use the correct dll for 64\32 bit
-4. Start Reaper (hopefully it starts without any issues. If not you might have to install the Microsoft Visual C++ 2019 runtime) 
+4. Start Reaper (hopefully it starts without any issues. If not you might have to install the Microsoft Visual C++ 2017 runtime [32bit](https://aka.ms/vs/15/release/VC_redist.x86.exe) | [64bit](https://aka.ms/vs/15/release/VC_redist.x64.exe)) 
 5. In Reaper go to Options>Preferences (or just Ctrl+P) (a new window will appear)
 6. Scroll down to the bottom and click on Control/OSC/web
 7. In the window click on add" (a new window will open)
