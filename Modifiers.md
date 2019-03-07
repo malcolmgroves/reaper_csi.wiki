@@ -9,7 +9,7 @@ To avoid creating dependencies between .axt files (where a control specified in 
 * Control
 * Alt
 
-In your .mst file you must name one or more controls on your surface with whichever of these you wish to use:
+In your .mst file you can name one or more controls on your surface with whichever of these you wish to use:
 
 ````     
 Shift PressRelease 90 46 7f 90 46 00    
