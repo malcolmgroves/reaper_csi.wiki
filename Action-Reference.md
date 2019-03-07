@@ -55,9 +55,9 @@
 * [[TimeDisplay]]
 
 ## Modifiers
-* [[Shift]]
-* [[Hold]]
-* [[Option]]
+* [[Shift|Modifiers]]
+* [[Hold|Modifiers]]
+* [[Option|Modifiers]]
 
 ## Reaper Actions
 ```    
