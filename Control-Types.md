@@ -22,7 +22,7 @@
     Takes two arguments, the messages that will be sent on click and on release of the control, eg:    
     ````UpperButton1 PressRelease 90 20 7f  90 20 00````    
     
-* [[PressReleaseFB|PressReleaseFB]
+* [[PressReleaseFB|PressReleaseFB]]
 
 ## Encoders
 * [[Encoder|Encoder]]
