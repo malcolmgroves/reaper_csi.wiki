@@ -25,7 +25,7 @@ You can see on each line we're specifying:
 * a type, eg. [[Fader14BitFB]], [[PressReleaseFB]], etc
 * whatever arguments are expected by the type, but in this example, they are midi message values expressed in hex (eg. 90 30 7f)
 
-The [[Control Reference]] will give you more details on the types and arguments expected. 
+The [[Control Types]] page will give you more details on the types and arguments expected. 
 
 ## Note:
 * Because the .mst file doesn't specify anything about behaviour, just surface capabilities, in theory anyone with the same model surface should be able to reuse the same .mst file, even if they want to assign different behaviours to those controls. eg. If I have a BCF2000, and so do you, in theory we can use the same .mst file. However, be careful here as if you have changed the configuration of your surface, it may be sending different midi messages, in which case someone else's .mst file may not work for you. 
