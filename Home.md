@@ -9,6 +9,7 @@ Comments/Corrections/Additions very welcome.
 * [[Conceptual Overview|Conceptual Overview]]
 * [[Defining Control Surface Capabilities (MST Files)|Defining Control Surface Capabilities]]
   * [[Control Types|Control Types]]
+  * [[Feedback]]
 * [[Defining Control Surface Behaviour|Defining Control Surface Behaviour]]
   * [[Invoking Multiple Actions|Invoking Multiple Actions]]
   * [[Action Reference|Action Reference]]
