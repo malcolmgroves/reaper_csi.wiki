@@ -19,3 +19,4 @@ Comments/Corrections/Additions very welcome.
   * [Examples that come with the pre-alpha download](https://stash.reaper.fm/v/33037/CSI%20pre%20alpha.zip)
   * [MixMonkey's BCF2000/BCR2000 example](https://stash.reaper.fm/v/35641/BCR%2BBCF2000CSI.zip)
   * [juedue's X-Touch One example](https://forum.cockos.com/showpost.php?p=2096644&postcount=2641)
+* Troubleshooting
