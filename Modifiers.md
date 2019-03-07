@@ -31,7 +31,8 @@ Control+Select6 TrackSelect
 
 You can also combine them together, such as:
 
-````Shift+Control+Option+Alt+SomeButton SomeAction    
+````    
+Shift+Control+Option+Alt+SomeButton SomeAction    
 ````    
 etc., but note that Shift+Control is the same as Control+Shift
 
