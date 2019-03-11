@@ -11,7 +11,7 @@ Within CSI you can define one or more Pages, with each Page containing the confi
 ### Surfaces
 Each Surface within your page is represented by 3 major pieces:
 
-* [MST file](Defining Control Surface Capabilities)- the Surface Template file, which specifies the Surface's capabilities. ie. what elements it contains (eg. buttons, faders, encoders, lights, displays, etc), and what MIDI messages it sends and expects to receive.
-* AXT file - the Action Template file, which specifies how the Surface elements defined in the MST file are mapped to Actions
+* [[MST file|Defining Control Surface Capabilities]]- the Surface Template file, which specifies the Surface's capabilities. ie. what elements it contains (eg. buttons, faders, encoders, lights, displays, etc), and what MIDI messages it sends and expects to receive.
+* [[AXT file|Defining Control Surface Behaviour]] - the Action Template file, which specifies how the Surface elements defined in the MST file are mapped to Actions
 * FXT folder - a folder structure containing a series of files defining how the Surface elements defined in the MST file will map to controls in you VST plugins
 
