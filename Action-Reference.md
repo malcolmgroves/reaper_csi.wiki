@@ -42,8 +42,8 @@
 * [[UnpinSelectedTracks]]
 
 ### Paging
-* [[GoPage]]
-* [[NextPage]]
+* [[GoPage|Paging Actions]]
+* [[NextPage|Paging Actions]]
 
 ### Unknown
 * [[CycleTimeline]]
