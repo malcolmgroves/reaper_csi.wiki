@@ -14,7 +14,6 @@ For the last two arguments, a message will be sent between b0 09 00 and b0 09 7f
 ### Notes:
 - When trying to decide if a Surface control should be represented using Fader7Bit or [[Encoder]], look at what values are actually being sent by the Surface. Fader7Bit expects an absolute value, whereas [[Encoder]] expects an increment/decrement value. See [this comment from MixMonkey on the forum](https://forum.cockos.com/showpost.php?p=2106087&postcount=2732):
 
-_ Use the CSI MIDI in monitor to see what's actually being sent.     
-If you see a single value being sent when you turn the control clockwise and another when the control is turned anti-clockwise, go with Encoder.    
-If you see a range of values sent when you turn the control (increasing in one direction, decreasing in the other) go with Fader7Bit.    
-_
+*Use the CSI MIDI in monitor to see what's actually being sent.*     
+*If you see a single value being sent when you turn the control clockwise and another when the control is turned anti-clockwise, go with Encoder.*    
+*If you see a range of values sent when you turn the control (increasing in one direction, decreasing in the other) go with Fader7Bit.*    
