@@ -25,6 +25,7 @@
 * [[TrackNameDisplay]]
 * [[TrackPanDisplay]]
 * [[TrackVolumeDisplay]]
+* [[TrackCycle]]
 
 ### Track Sends
 * [[TrackSendVolume]]
@@ -45,11 +46,13 @@
 * [[GoPage|Paging Actions]]
 * [[NextPage|Paging Actions]]
 
-### Unknown
+###Cycling
+* [[TrackCycle]]
 * [[CycleTimeline]]
 * [[CycleTimeDisplayModes]]
+
+### Unknown
 * [[SetScrollLink]]
-* [[TrackCycle]]
 * [[TrackTouchControlled]]
 * [[TrackTouch]]
 * [[TimeDisplay]]
