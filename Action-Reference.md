@@ -25,11 +25,13 @@
 * [[TrackNameDisplay]]
 * [[TrackPanDisplay]]
 * [[TrackVolumeDisplay]]
+* [[TrackBank]]
 * [[TrackCycle]]
 
 ### Track Sends
 * [[TrackSendVolume]]
 * [[TrackSendMute]]
+* [[TrackSendBank]]
 
 ### FX
 * [[MapSingleFXToWidgetsForTrack]]
@@ -42,11 +44,11 @@
 * [[PinSelectedTracks]]
 * [[UnpinSelectedTracks]]
 
-### Paging
+### Paging  
 * [[GoPage|Paging Actions]]
 * [[NextPage|Paging Actions]]
 
-###Cycling
+### Cycling
 * [[TrackCycle]]
 * [[CycleTimeline]]
 * [[CycleTimeDisplayModes]]
