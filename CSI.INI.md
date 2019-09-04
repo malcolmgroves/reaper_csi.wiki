@@ -1,0 +1,30 @@
+As mentioned on the [[Installation]] page, the configuration of your CSI installation is ultimately stored in a file called csi.ini. 
+
+Here's what mine looks like currently:
+```
+MidiInMonitor On
+MidiOutMonitor On
+VSTMonitor On
+
+Page HomePage FollowMCP NoSynchPages UseTrackColoring 75 255 166
+MidiSurface AlphaTrack 8 8 AlphaTrack.mst AlphaTrack UseZoneLink
+MidiSurface BCF2000Left 10 10 BCF2000.mst BCF2000Left UseZoneLink
+MidiSurface BCF2000Right 2 3 BCF2000.mst BCF2000Right UseZoneLink
+MidiSurface FCB1010 1 2 FCB1010.mst FCB1010 UseZoneLink
+```
+
+The first three lines control what will show up in the MIDI Monitor window: Incoming midi, outgoing midi, and details of VST param names. These are very useful when you're trying to setup/debug your configuration.
+
+The line starting with "Page" defines, funnily enough, a Page. In this case I have one called HomePage, which is set to follow the Master Control Panel (MCP). I need to dig into this more, but my understanding is that this let's me set up bankable tracks, so my 16 faders on my BCF2000's can bank across many more tracks in Reaper. The current 16 tracks that they are mapped to are tinted with the colour defined after UseTrackColoring. 
+
+All the lines that come after that, starting with MidiSurface, represent each of my control surfaces. IF we look at one of them:
+
+`MidiSurface FCB1010 1 2 FCB1010.mst FCB1010 UseZoneLink`
+
+From left to right, this states that:
+* I have a control surface named FCB1010
+* It sends MIDI into Reaper on channel 1
+* It receives MIDI from Reaper on channel 2
+* The controls it contains are defined in a file called FCB1010.mst (see [[Defining Control Surface Capabilities]])
+* The zones it is part of are in a directory called FCB1010 (see [[Defining Control Surface Behaviour]]
+* UseZoneLink (I think) means it takes part in zones that might stretch across multiple surfaces
