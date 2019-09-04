@@ -9,9 +9,10 @@ Right now it supports MIDI, but OSC support is planned.
 Within CSI you can define one or more Pages, with each Page containing the configuration information for whatever Surfaces and Actions you want CSI to recognise. Only one Page can be active in Reaper at any time, [[but you can switch between Pages easily|Paging Actions]]. So for example, you might have a Recording Page and a Mixing Page, with the physical elements on your Surfaces (eg. buttons, faders, etc) mapped to different actions in each.
 
 ### Surfaces
-Each Surface within your page is represented by 3 major pieces:
+Each Surface within your page is represented by 2 major pieces:
 
 * [[MST file|Defining Control Surface Capabilities]]- the Surface Template file, which specifies the Surface's capabilities. ie. what elements it contains (eg. buttons, faders, encoders, lights, displays, etc), and what MIDI messages it sends and expects to receive.
-* [[AXT file|Controlling Reaper]] - the Action Template file, which specifies how the Surface elements defined in the MST file are mapped to Actions
-* [[FXT folder|Controlling Plugins]] - a folder structure containing a series of files defining how the Surface elements defined in the MST file will map to controls in you VST plugins
+* [[Zone file|Defining Behaviour]] - Zone files can define a couple of different behaviours:
+  * [[Controlling Reaper]] - how the Surface elements defined in the MST file are mapped to Actions
+  * [[Controlling Plugins]] - how the Surface elements defined in the MST file will map to parameters in you VST plugins
 
