@@ -5,6 +5,7 @@ This is not aimed at being exhaustive documentation. More that right now, figuri
 Also note, CSI is currently in pre-alpha release, and as such, the syntax of the config files are in flux. I'll try to keep this page current, but no promises. If you find something out of date, either comment to let me know, or even better, edit the page and fix it. Comments/Corrections/Additions are very welcome. 
 
 * [[Installation]]
+  * [[CSI.INI]]
 * [[Release History]]
 * [[Conceptual Overview]]
 * [[Defining Control Surface Capabilities]]
