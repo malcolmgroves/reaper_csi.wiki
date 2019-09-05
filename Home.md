@@ -9,8 +9,9 @@ Also note, CSI is currently in pre-alpha release, and as such, the syntax of the
 * [[Release History]]
 * [[Conceptual Overview]]
 * [[Defining Control Surface Capabilities]]
-  * [[Control Types]]
-  * [[Feedback]]
+  * [[Message Generators]]
+  * [[Feedback Processors]]
+  * [[Virtual Widgets]]
 * [[Defining Control Surface Behaviour]]
   * [[Controlling Reaper]]
   * [[Controlling Plugins]]
@@ -21,3 +22,7 @@ Also note, CSI is currently in pre-alpha release, and as such, the syntax of the
   * [Examples that come with the pre-alpha download](https://stash.reaper.fm/v/33037/CSI%20pre%20alpha.zip)
 * Troubleshooting
   * [[Controller is unavailable after editing CSI Preferences]]
+
+* Legacy format
+  * [[Control Types]]
+  * [[Feedback]]
