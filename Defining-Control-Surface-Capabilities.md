@@ -30,7 +30,7 @@ A few things to note:
 * Within each Widget, we define the capabilities of that widget. These could be one or more of either:
   * [[Message Generators]] - things that will result in a message being sent to CSI. eg. Press, PressRelease, Fader14Bit, etc
   * [[Feedback Processors]] - things that will receive a message back from CSI to display feedback on the surface. eg. FB_TwoState, FB_Fader14Bit, etc where the FB represents FeedBack. 
-* Each of the Message Generators and Feedback Processors have a number of parameters that follow them that define the MIDI Message details sent/received and other behaviour. Look at the specific [[Message Generator]]/[[Feedback Processor]] you are using to see what parameters it supports. 
+* Each of the Message Generators and Feedback Processors may have a varying number of parameters that follow them that define the MIDI Message details sent/received and other behaviour. Look at the specific [[Message Generator]]/[[Feedback Processor]] you are using to see what parameters it supports. 
 
 So for example, my UpperButton1 Widget is defined as:
 ```
@@ -41,8 +41,8 @@ WidgetEnd
 ```
 Which says this Widget is a combination of a:
 * PressRelease MIDI Generator, which means:
- * when pressed it will send the MIDI Message 90 20 7f 
- * when released it will send the MIDI Message 90 20 00
+  * when pressed it will send the MIDI Message 90 20 7f 
+  * when released it will send the MIDI Message 90 20 00
 * and a FB_TwoState Feedback Processor, which will:
   * receive a MIDI Message of either 90 20 7f to 90 20 00 and display that to the user. In my case, this is displayed as an LED, where 90 20 7f represents the On state and 90 20 00 represents the Off state. 
 
