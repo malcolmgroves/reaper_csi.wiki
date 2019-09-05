@@ -5,27 +5,54 @@ We define this in a file with a .mst extension. Beyond the .mst extension, the r
 Here's a snippet from one of my .mst files:
 
 ```     
-Fader1 Fader14BitFB e0 7f 7f  e0 00 00    
-Fader2 Fader14BitFB e1 7f 7f  e1 00 00    
-Fader3 Fader14BitFB e2 7f 7f  e2 00 00    
-Fader4 Fader14BitFB e3 7f 7f  e3 00 00    
-Fader5 Fader14BitFB e4 7f 7f  e4 00 00    
-Fader6 Fader14BitFB e5 7f 7f  e5 00 00    
-Fader7 Fader14BitFB e6 7f 7f  e6 00 00    
-Fader8 Fader14BitFB e7 7f 7f  e7 00 00    
-    
-UserButton1 PressReleaseFB 90 30 7f  90 30 00    
-UserButton2 PressReleaseFB 90 31 7f  90 31 00    
-UserButton3 PressReleaseFB 90 32 7f  90 32 00    
-UserButton4 PressReleaseFB 90 33 7f  90 33 00    
+Widget Rotary8
+	Fader7Bit b0 20 7f
+	FB_Fader7Bit b0 20 00
+WidgetEnd
+
+Widget RotaryPush8 
+    Press 90 1f 7f
+WidgetEnd
+
+Widget UpperButton1 
+    PressRelease 90 20 7f  90 20 00
+    FB_TwoState 90 20 7f  90 20 00
+WidgetEnd 
+
+Widget Fader1 
+    Fader14Bit e0 7f 7f
+    FB_Fader14Bit e0 7f 7f
+WidgetEnd   
 ```    
 
-You can see on each line we're specifying: 
-* a name for the control, eg. Fader1, UserButton1, etc 
-* a type, eg. [[Fader14BitFB]], [[PressReleaseFB]], etc
-* whatever arguments are expected by the type, but in this example, they are midi message values expressed in hex (eg. 90 30 7f)
+A few things to note:
+* We're defining named Widgets. A Widget very often maps to a single physical control on a Surface, however it's important to realise it doesn't have to. For example a Widget may be a combination of a button and separate LED.
+* Within each Widget, we define the capabilities of that widget. These could be one or more of either:
+  * [[Message Generators]] - things that will result in a message being sent to CSI. eg. Press, PressRelease, Fader14Bit, etc
+  * [[Feedback Processors]] - things that will receive a message back from CSI to display feedback on the surface. eg. FB_TwoState, FB_Fader14Bit, etc where the FB represents FeedBack. 
+* Each of the Message Generators and Feedback Processors have a number of parameters that follow them that define the MIDI Message details sent/received and other behaviour. Look at the specific [[Message Generator]]/[[Feedback Processor]] you are using to see what parameters it supports. 
 
-The [[Control Types]] page will give you more details on the types and arguments expected. 
+So for example, my UpperButton1 Widget is defined as:
+```
+Widget UpperButton1 
+    PressRelease 90 20 7f  90 20 00
+    FB_TwoState 90 20 7f  90 20 00
+WidgetEnd 
+```
+Which says this Widget is a combination of a:
+* PressRelease MIDI Generator, which means:
+ * when pressed it will send the MIDI Message 90 20 7f 
+ * when released it will send the MIDI Message 90 20 00
+* and a FB_TwoState Feedback Processor, which will:
+  * receive a MIDI Message of either 90 20 7f to 90 20 00 and display that to the user. In my case, this is displayed as an LED, where 90 20 7f represents the On state and 90 20 00 represents the Off state. 
+
+Whereas my RotaryPush8 widget is much simpler, using only a Press Message Generator that sends the MIDI Message 90 20 7f when it is pressed. Nothing on release, and no feedback.  
+```
+Widget RotaryPush8 
+    Press 90 1f 7f
+WidgetEnd
+```
+
 
 ## Note:
 * Because the .mst file doesn't specify anything about behaviour, just surface capabilities, in theory anyone with the same model surface should be able to reuse the same .mst file, even if they want to assign different behaviours to those controls. eg. If I have a BCF2000, and so do you, in theory we can use the same .mst file. However, be careful here as if you have changed the configuration of your surface, it may be sending different midi messages, in which case someone else's .mst file may not work for you. 
