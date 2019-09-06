@@ -1,5 +1,3 @@
-
-
 ## Built-in Actions
 
 ### Transport
@@ -11,12 +9,17 @@
 
 ### Master Track
 * [[MasterTrackVolume]]
+* [[MasterTrackOutputMeter]] 
+* [[MasterTrackTouch]]
+* [[MasterTrackUniqueSelect]]
 
 ### Tracks
 * [[TrackPan]]
+* [[TrackPanWidth]]
 * [[TrackSelect]]
 * [[TrackUniqueSelect]]
 * [[TrackVolume]]
+* [[TrackVolumeDB]]
 * [[TrackSolo]]
 * [[TrackMute]]
 * [[TrackRangeSelect]]
@@ -24,19 +27,44 @@
 * [[TrackOutputMeter]]
 * [[TrackNameDisplay]]
 * [[TrackPanDisplay]]
+* [[TrackPanWidthDisplay]]
 * [[TrackVolumeDisplay]]
 * [[TrackBank]]
 * [[TrackCycle]]
+* [[TrackTouch]] 
+* [[TrackTouchControlled]] 
+* [[TrackAutoMode]]
+* [[SelectTrackRelative]]
 
 ### Track Sends
 * [[TrackSendVolume]]
 * [[TrackSendMute]]
 * [[TrackSendBank]]
+* [[TrackSendPan]]
+* [[TrackSendInvertPolarity]] 
+* [[TrackSendPrePost]] 
+* [[TrackSendNameDisplay]] 
+* [[TrackSendVolumeDisplay]]
+* [[ToggleMapSelectedTrackSends]] 
+* [[MapSelectedTrackSendsToWidgets]]
 
 ### FX
 * [[MapSingleFXToWidgetsForTrack]]
 * [[MapTrackAndFXToWidgets]]
 * [[SetShowFXWindows]]
+* [[FXNameDisplay]] 
+* [[FXParam]] 
+* [[FXParamRelative]] 
+* [[FXParamNameDisplay]] 
+* [[FXParamValueDisplay]] 
+* [[FXGainReductionMeter]]
+* [[ToggleMapSelectedTrackFX]] 
+* [[ToggleMapSelectedTrackFXMenu]] 
+* [[ToggleMapFocusedFX]] 
+* [[MapSelectedTrackFXToWidgets]] 
+* [[MapSelectedTrackFXToMenu]] 
+* [[MapFocusedFXToWidgets]] 
+* [[GoFXSlot]]
 
 ### Banking
 * [[TrackBank]]
@@ -48,6 +76,10 @@
 * [[GoPage|Paging Actions]]
 * [[NextPage|Paging Actions]]
 
+### Zones
+* [[GoZone|Zone Actions]]
+* [[GoSubZone|Zone Actions]]
+
 ### Cycling
 * [[TrackCycle]]
 * [[CycleTimeline]]
@@ -55,9 +87,13 @@
 
 ### Unknown
 * [[SetScrollLink]]
-* [[TrackTouchControlled]]
-* [[TrackTouch]]
+* [[ToggleScrollLink]] 
 * [[TimeDisplay]]
+* [[NoAction]]
+* [[CycleTimeDisplayModes]]
+* [[CycleTimeline]] 
+* [[TogglePin]]  
+* [[GlobalAutoMode]]
 
 ## Modifiers
 * [[Shift|Modifiers]]
