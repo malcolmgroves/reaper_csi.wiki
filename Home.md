@@ -22,7 +22,3 @@ Also note, CSI is currently in alpha release, and as such, the syntax of the con
   * [Examples that come with the pre-alpha download](https://stash.reaper.fm/v/33037/CSI%20pre%20alpha.zip)
 * Troubleshooting
   * [[Controller is unavailable after editing CSI Preferences]]
-
-* Legacy syntax
-  * [[Control Types]]
-  * [[Feedback]]
