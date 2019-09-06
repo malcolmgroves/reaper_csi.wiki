@@ -19,6 +19,6 @@ Also note, CSI is currently in alpha release, and as such, the syntax of the con
   * [[Navigators]]
   * [[Invoking Multiple Actions]]
 * Examples
-  * [Examples that come with the pre-alpha download](https://stash.reaper.fm/v/33037/CSI%20pre%20alpha.zip)
+  * [Examples that come with the alpha download](https://stash.reaper.fm/v/36903/CSI%20alpha.zip)
 * Troubleshooting
   * [[Controller is unavailable after editing CSI Preferences]]
