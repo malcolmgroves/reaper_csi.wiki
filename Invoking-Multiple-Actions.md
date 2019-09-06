@@ -1,4 +1,4 @@
-Invoking multiple Actions from a single Control is as simple as defining more than one in your axt/fxt file, eg:
+Invoking multiple Actions from a single Control is as simple as defining more than one in your zone file, eg:
 
 ```
 Button1 TrackMute     
