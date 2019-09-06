@@ -2,7 +2,7 @@ Modifiers are a way to indicate that you want one control to perform different a
 
 ## Global Modifiers
 
-To avoid creating dependencies between .axt files (where a control specified in one is referenced in another), there are a set of global modifiers available:
+To avoid creating dependencies between zone files (where a control specified in one is referenced in another), there are a set of global modifiers available:
  
 * Shift
 * Option
