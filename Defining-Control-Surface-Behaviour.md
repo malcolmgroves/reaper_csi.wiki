@@ -8,7 +8,7 @@ In this example, the AlphaTrack.mst was where we defined what widgets were on th
 
 Note: You can put them all in one file, you can break them out in dozens of files, totally up to you. CSI will read in all the .zon files it finds in this subdirectory, so do whatever you find easier to manage. 
 
-Inside these .zon files, we can create as many [[Zones]] as we like, to map the widgets on this surface to the actions we want to trigger. As you'll see on [[that page|Zones]], we can also switch between currently active zones, overlay zones on top of each other, etc. 
+Inside these .zon files, we can create as many [[Zones]] as we like, to map the widgets on this surface to the actions we want to trigger. As you'll see on [[that page|Zones]], we can also switch between currently active zones, compose zones out of other zones, etc. 
 
 ## Types of Zones
 
