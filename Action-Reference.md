@@ -103,7 +103,7 @@
 * [[Hold|Modifiers]]
 * [[Toggle|Modifiers]]
 * [[Invert|Modifiers]]
-* [[IgnoreRelease|Modifiers]]
+* [[Press|Modifiers]]
 
 
 ## Reaper Actions
