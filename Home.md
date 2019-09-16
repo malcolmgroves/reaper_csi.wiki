@@ -14,6 +14,7 @@ Also note, CSI is currently in alpha release, and as such, the syntax of the con
   * [[Virtual Widgets]]
 * [[Defining Control Surface Behaviour]]
   * [[Zones]]
+  * [[FX Zones]]
   * [[Action Reference]]
   * [[Modifiers]]
   * [[Navigators]]
