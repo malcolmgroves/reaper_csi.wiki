@@ -1,11 +1,11 @@
 ## Built-in Actions
 
 ### Transport
-* [[Play]]
-* [[Stop]]
-* [[Rewind]]
-* [[FastForward]]
-* [[Record]]
+* [[Play|Transport Actions]]
+* [[Stop|Transport Actions]]
+* [[Rewind|Transport Actions]]
+* [[FastForward|Transport Actions]]
+* [[Record|Transport Actions]]
 
 ### Master Track
 * [[MasterTrackVolume]]
@@ -79,7 +79,6 @@
 
 ### Zones
 * [[GoZone|Zone Actions]]
-* [[GoSubZone|Zone Actions]]
 * [[ParentZone|Zone Actions]]
 
 ### Cycling
