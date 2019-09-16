@@ -6,7 +6,7 @@ GoZone allows us to "overlay" a new zone over the top of the current zones. Para
 
 `RotaryPush| GoZone Pan|`
 
-See the page on [[Zones|Changing Zones]] for more details.
+See the page on [[Changing Zones|Zones]] for more details.
 
 ## GoSubZone
 
