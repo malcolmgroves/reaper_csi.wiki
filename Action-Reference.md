@@ -71,6 +71,7 @@
 * [[TrackSendBank]]
 * [[PinSelectedTracks]]
 * [[UnpinSelectedTracks]]
+* [[ToggleScrollLink]]
 
 ### Paging  
 * [[GoPage|Paging Actions]]
@@ -86,8 +87,7 @@
 * [[CycleTimeDisplayModes]]
 
 ### Unknown
-* [[SetScrollLink]]
-* [[ToggleScrollLink]] 
+* [[SetScrollLink]] 
 * [[TimeDisplay]]
 * [[NoAction]]
 * [[CycleTimeDisplayModes]]
