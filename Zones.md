@@ -76,3 +76,21 @@ ZoneEnd
 ````
 
 ## Changing Zones
+We can also change which zones are active at the moment. Notice in my Channel zone definition above, the RotaryPush widgets are mapped to an Action called GoZone:
+
+`RotaryPush| GoZone PanWidth|`
+
+That is telling CSI to "overlay" that zone over the currently active zones. Any widgets used in the new PanWidth zone that were previously mapped in the currently active zones  will now trigger the actions defined in the PanWidth zone. Any that aren't used in the PanWidth zone will keep performing the actions they were before we triggered [[GoZone|Zone Actions]]. 
+
+````
+Zone PanWidth|1-8
+	TrackNavigator
+	ParentZone Channel|
+	Rotary| TrackPanWidth 1
+	RotaryPush| GoZone Pan|
+ZoneEnd
+````
+
+This zone could of course jump to another zone, as you can see with the call to [[GoZone|Zone Actions]] Pan on the second last line. 
+
+This results in a very flexible system where can temporarily change certain control's behaviour in response to whatever widgets and/or [[Virtual Widgets]] we like.  
