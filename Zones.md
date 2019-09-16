@@ -4,7 +4,7 @@ Zones are where we do two things:
 * where we map the widgets defined in our mst files to the actions we want to perform when they are invoked (pressed, rotated, etc)
 * where we group multiple action/widget mappings together into related groups. 
 
-## Widget/Action Mappings
+## A Simple Example
 
 The widget/action mapping part is easy. Let's say we have a widget called PlayButton, and we want it to perform the Play action when pressed, we would simply use the following syntax in our zon file. 
 
@@ -14,12 +14,19 @@ PlayButton Play
 
 There's obviously more options than just play. Have a look at the [[Action Reference]] page for more examples. 
 
-However, we can't just have this sitting by itself. We need to put it inside a zone definition, usually along with other widgets performing related functions (say, the Stop, Record, FF, Rewind buttons, etc). Look at the next section to see that.
+However, we can't just have this sitting by itself. We need to put it inside a zone definition, usually along with other widgets performing related functions (say, the Stop, Record, FF, Rewind buttons, etc). At a minimum, we’d need something like this:
 
+````
+Zone Home
+        PlayButton Play
+ZoneEnd
+````
 
-## Zones as Collections
+Provided our [[CSI.INI]] and Widget definitions are setup correctly, this should allow us to control the Play button from our Surface.
 
-For example, I might group a bunch of widgets together into a zone called MasterButtons, because the actions I am assigning to them are conceptually related:
+## A Slightly More Useful Example
+
+As great as it is to get that first action happening when you press a Surface button, let’s look at a slightly more interesting example. I might group a bunch of widgets together into a zone called MasterButtons, because the actions I am assigning to them are conceptually related:
 
 ````
 Zone MasterButtons
@@ -64,7 +71,7 @@ ZoneEnd
 
 Note the syntactic shortcut here of using |1-8 after the name. In this case the control surface probably has 8 sets of faders, so this shortcut saves us from having to define each one individually. Everywhere in the Zone definition that you see the | character, it will get substituted the values from 1 to 8. 
 
-We can also compose Zones together, so for example I might define a Zone called Home, which in addition to defining some widget/action mappings, also pulls in the MasterButtons and Channel zones above:
+Lastly, I might compose those Zones together into my Home Zone, defining some widget/action mappings while also pulling in the MasterButtons and Channel zones from earlier:
 
 ````
 Zone Home
