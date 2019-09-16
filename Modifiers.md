@@ -42,7 +42,10 @@ Zone Buttons
 ZoneEnd
 ````    
 
+
 > Notice that I included the first line above (Shift Shift) to have the Shift modifier recognised in this Zone. Apparently I shouldn't need to do this. Modifiers are meant to be global to a page, and as long as they are defined in a zone somewhere in that page, they should be able to be used anywhere. However, I couldn't get mine to be recognised until I added this line. Try it without it, but if it doesn't seem to work, add this line in and see how you go. 
+
+
 
 
 You can also combine them together, such as:
