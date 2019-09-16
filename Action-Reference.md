@@ -80,6 +80,7 @@
 ### Zones
 * [[GoZone|Zone Actions]]
 * [[GoSubZone|Zone Actions]]
+* [[ParentZone|Zone Actions]]
 
 ### Cycling
 * [[TrackCycle]]
