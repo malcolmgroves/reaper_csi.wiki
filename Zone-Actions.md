@@ -1,0 +1,7 @@
+
+
+## GoZone allows us to "overlay" a new zone over the top of the current zones. Parameter is the name of the new zone you wish to load:
+
+`RotaryPush| GoZone Pan|`
+
+See the page on [[Zones|Changing Zones]] for more details.
