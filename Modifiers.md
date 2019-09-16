@@ -13,19 +13,19 @@ In your .mst file you can name one or more controls on your surface with whichev
 
 ````     
 Widget Shift
-	PressRelease 90 46 7f 90 46 00
+	Press 90 46 7f 90 46 00
 WidgetEnd
 
 Widget Option
-	PressRelease 90 47 7f 90 47 00
+	Press 90 47 7f 90 47 00
 WidgetEnd
 
 Widget Control
-	PressRelease 90 48 7f 90 48 00
+	Press 90 48 7f 90 48 00
 WidgetEnd
 
 Widget Alt
-	PressRelease 90 49 7f 90 49 00
+	Press 90 49 7f 90 49 00
 WidgetEnd  
 ````     
 
@@ -33,6 +33,7 @@ Now you can use them like this in any of your zone files:
 
 ````   
 Zone Buttons
+ 	Shift Shift
  	Save Reaper 40026
 	Shift+Save Reaper 40022
 
@@ -40,6 +41,8 @@ Zone Buttons
 	Shift+Undo Reaper 40030
 ZoneEnd
 ````    
+Notice that I needed to include the first line above (Shift Shift) to have the Shift modifier recognised in this Zone. 
+
 
 You can also combine them together, such as:
 
