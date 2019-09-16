@@ -74,3 +74,5 @@ Zone Home
 	IncludedZonesEnd
 ZoneEnd
 ````
+
+## Changing Zones
