@@ -6,7 +6,6 @@ Also note, CSI is currently in alpha release, and as such, the syntax of the con
 
 * [[Installation]]
   * [[CSI.INI]]
-* [[Release History]]
 * [[Conceptual Overview]]
 * [[Defining Control Surface Capabilities]]
   * [[Message Generators]]
