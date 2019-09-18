@@ -12,7 +12,7 @@ Within CSI you can define one or more Pages, with each Page containing the confi
 Each Surface within your page is represented by 2 major pieces:
 
 * [[MST file|Defining Control Surface Capabilities]]- the Surface Template file, which specifies the Surface's capabilities. ie. what elements it contains (eg. buttons, faders, encoders, lights, displays, etc), and what MIDI messages it sends and expects to receive.
-* [[Zone file|Defining Behaviour]] - Zone files can define a couple of different behaviours:
-  * [[Controlling Reaper]] - how the Surface elements defined in the MST file are mapped to Actions
-  * [[Controlling Plugins]] - how the Surface elements defined in the MST file will map to parameters in you VST plugins
+* [[Zone file|Defining Control Surface Behaviour]] - Zone files can define a couple of different behaviours:
+  * [[Controlling Reaper|Zones]] - how the Surface elements defined in the MST file are mapped to Actions
+  * [[Controlling Plugins| FX Zones]] - how the Surface elements defined in the MST file will map to parameters in you VST plugins
 
