@@ -25,7 +25,7 @@ For example, this could be a button, as this example shows:
 ````
 Zone Home 
         ...
-	Plugin| MapFocusedFXToWidgets
+	Plugin MapFocusedFXToWidgets
         ...
 ZoneEnd
 ````  
