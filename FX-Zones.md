@@ -40,7 +40,7 @@ ZoneEnd
 Let's walk through the key pieces:
 * The first line ``Zone "VST: ReaEQ (Cockos)" ReaEQ`` defines the plugin that this zone is for, and needs to match the name of the plugin as it appears in caption of the plugin window (see the first screenshot above, before the hyphen)
 * Don't worry about the second line above, we'll deal with that below in the [[How to activate an FX Zone|FX-Zones#how-to-activate-an-fx-zone]] section.
-* We then have one line for each widget/plugin parameter mapping we want to create. As an example, the first one looks like this ``RotaryG11 FXParam 0 "Freq-Band 1"`` and breakdown as:
+* We then have one line for each widget/plugin parameter mapping we want to create. As an example, the first one looks like this ``RotaryG11 FXParam 0 "Freq-Band 1"`` and breaksdown as:
   * ``RotaryG11`` - the name of the widget
   * ``FX Param 0`` - the index of the plugin's parameter (I'll show you how to find that in a second)
   * ``"Freq-Band 1"`` - as far as I can tell, this is just whatever name you want to give the parameter. It seems to work whatever string you put in here. My guess is it will be used if your surface has scribble strips LCD's above the controls.  
@@ -62,7 +62,7 @@ ToDo, once the MIDILearn UI is settled.
 
 ## How to activate an FX Zone
 
-So, now we have our zone, we need a way to activate it. With [[normal zones|Zones]], we could just [[GoZone|Zone-Actions]] to it using a widget, but with FX Zones, there are a couple of options:
+So, now we have our zone, we need a way to activate it. With [[normal zones|Zones]], we could just [[GoZone|Zone-Actions]] to it using a widget, but with FX Zones it is slightly different. We have a couple of options:
 
 * [[Activate all the FX Zones for the currently selected track|MapSelectedTrackFXToWidgets]]
 * [[Activate the FX Zone for the currently selected/focused FX window|MapFocusedFXToWidgets]]
