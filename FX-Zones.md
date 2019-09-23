@@ -62,7 +62,7 @@ ToDo, once the MIDILearn UI is settled.
 
 ## How to activate an FX Zone
 
-So, now we have our zone, we need a way to activate it. With normal zones, we can just GoZone to it using a widget, but with FX Zones, there are a couple of options:
+So, now we have our zone, we need a way to activate it. With [[normal zones|Zones]], we could just [[GoZone|Zone-Actions]] to it using a widget, but with FX Zones, there are a couple of options:
 
 * [[Activate all the FX Zones for the currently selected track|MapSelectedTrackFXToWidgets]]
 * [[Activate the FX Zone for the currently selected/focused FX window|MapFocusedFXToWidgets]]
