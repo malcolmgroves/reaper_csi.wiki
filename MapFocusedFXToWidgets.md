@@ -34,4 +34,4 @@ Another alternative would be to use one of our [[Virtual Widgets]], namely, ``On
 
 ### Notes:
 * In the alpha version of CSI, OnFXFocus has a few issues. For example, sometimes it doesn't fire for the first FX in a chain. Switching away to another FX window and then back again usually fixes this.  
-* Like [MapSelectedTrackFXToWidgets], remember to give yourself a way back to your Home Zone. A widget somewhere mapped to GoZone Home will let you exit the FX Zone when you're done and get back to controlling the rest of Reaper. 
+* Like [[MapSelectedTrackFXToWidgets]], remember to give yourself a way back to your Home Zone. A widget somewhere mapped to GoZone Home will let you exit the FX Zone when you're done and get back to controlling the rest of Reaper. 
