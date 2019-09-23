@@ -1,4 +1,4 @@
-As an alternative to [[MapSelectedTrackFXToWidgets]] you may want to be a little more selective in which FX Zones get activated and when. Instead, we can activate only the FX Zone for the currently active FX window, using MapFocusedFXToWidgets.
+As an alternative to [[MapSelectedTrackFXToWidgets]] you may want to be a little more selective in which FX Zones get activated and when. In this case, we can activate only the FX Zone for the currently active FX window, using MapFocusedFXToWidgets.
 
 To enable this, we need to do two things:
 
