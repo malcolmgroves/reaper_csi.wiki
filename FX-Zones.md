@@ -1,7 +1,7 @@
-FX Zones are similar to normal [[Zones]] in that we are mapping Widgets defined in our mst files to behaviour we want to occur. The major difference is about what that behaviour is. In a normal Zone we're binding the widgets to some sort of action in Reaper, whereas for FX Zones, we're binding them to a parameter value in an FX plugin (eg. a VST, etc)
+FX Zones are similar to normal [[Zones]] in that we are mapping [[Widgets defined in our mst files|Defining Control Surface Capabilities]] to behaviour we want to occur. The major difference is about what that behaviour is. In a [[normal Zone|Zones]] we're binding the widgets to some sort of action in Reaper, whereas for FX Zones, we're binding them to a parameter value in an FX plugin (eg. a VST, etc)
 
 ## A simple ReaEQ example
-As an example, I have one of my BCF2000's mapped to control ReaEQ. For each band I add, it maps an Encoder to control the Frequency, a Fader to control the Gain, and Shift plus the Encoder to control the Bandwidth/Q. 
+As an example, I have one of my BCF2000's mapped to control ReaEQ. For each band I add, it maps an [[Encoder]] to control the Frequency, a [[Fader|Fader7Bit]] to control the Gain, and [[Shift plus the Encoder|Modifiers]] to control the Bandwidth/Q. 
 
 [[images/reaeq.png]] 
 
@@ -38,12 +38,12 @@ ZoneEnd
 ````
 
 Let's walk through the key pieces:
-* The first line ``Zone "VST: ReaEQ (Cockos)" ReaEQ`` defines the plugin that this zone is for, and needs to match the name of the plugin as it appears in caption of the plugin window (see the first srceenshot above, before the hyphen)
-* Don't worry about the second and third liens above, we'll deal with that below in the How to activate an FX Zone section.
+* The first line ``Zone "VST: ReaEQ (Cockos)" ReaEQ`` defines the plugin that this zone is for, and needs to match the name of the plugin as it appears in caption of the plugin window (see the first screenshot above, before the hyphen)
+* Don't worry about the second line above, we'll deal with that below in the [[How to activate an FX Zone|FX-Zones#how-to-activate-an-fx-zone]] section.
 * We then have one line for each widget/plugin parameter mapping we want to create. As an example, the first one looks like this ``RotaryG11 FXParam 0 "Freq-Band 1"`` and breakdown as:
   * ``RotaryG11`` - the name of the widget
   * ``FX Param 0`` - the index of the plugin's parameter (I'll show you how to find that in a second)
-  * ``"Freq-Band 1"`` - as far as I can tell, this is just whatever name you wan to give the parameter. It seems to work whatever string you put in here. My guess is it will be used if your surface has scribble strips above the controls.  
+  * ``"Freq-Band 1"`` - as far as I can tell, this is just whatever name you want to give the parameter. It seems to work whatever string you put in here. My guess is it will be used if your surface has scribble strips LCD's above the controls.  
 
 Once you've created your .zon file, put it in the Zone directory for whatever Surface it refers to (the same folder you have your other Zone definitions for that surface. In theory I guess you could even put it in the same file as the other zones for that surface, but so far I've tended to go with one file per plugin.
 
