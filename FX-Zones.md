@@ -58,7 +58,14 @@ Note I said "as it is currently setup" just then. If you add another band to Rea
 
 ### Generating a Raw FX zon file
 
-ToDo
+ToDo, once the MIDILearn UI is settled.
 
 ## How to activate an FX Zone
+
+So, now we have our zone, we need a way to activate it. With normal zones, we can just GoZone to it using a widget, but with FX Zones, there are a couple of options:
+
+* [[Activate all the FX Zones for the currently selected track|MapSelectedTrackFXToWidgets]]
+* [[Activate the FX Zone for the currently selected/focused FX window|MapFocusedFXToWidgets]]
+
+You can of course mix and match these, activating some FX Zones when the track is selected, and others only when the FX Window is focused, but any one FX Zone can only be activated by one one or the other, not both.  
 
