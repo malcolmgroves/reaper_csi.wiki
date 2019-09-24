@@ -43,9 +43,9 @@ Let's walk through the key pieces:
 * We then have one line for each widget/plugin parameter mapping we want to create. As an example, the first one looks like this ``RotaryG11 FXParam 0 "Freq-Band 1"`` and breaksdown as:
   * ``RotaryG11`` - the name of the widget
   * ``FX Param 0`` - the index of the plugin's parameter (I'll show you how to find that in a second)
-  * ``"Freq-Band 1"`` - as far as I can tell, this is just whatever name you want to give the parameter. It seems to work whatever string you put in here. My guess is it will be used if your surface has scribble strips LCD's above the controls.  
+  * ``"Freq-Band 1"`` - this can be whatever name you want to give the parameter. If your surface has scribble strips displays above the controls, this is the name that will be displayed.  
 
-Once you've created your .zon file, put it in the Zone directory for whatever Surface it refers to (the same folder you have your other Zone definitions for that surface. In theory I guess you could even put it in the same file as the other zones for that surface, but so far I've tended to go with one file per plugin.
+Once you've created your .zon file, put it in the Zone directory for whatever Surface it refers to (the same folder you have your other Zone definitions for that surface. In theory you could even put it in the same file as the other zones for that surface, but this is not recommended. It's much easier, clearer and more reusable to go with one file per plugin.
 
 ### Finding Parameter Indexes
 Hopefully that's pretty easy, except for that Param Index issue. Where do we find them? One easy way I've found is to bring up the FX window in Reaper, and then click the UI button. 
