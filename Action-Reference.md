@@ -1,4 +1,4 @@
-## Built-in Actions
+## CSI Actions
 
 ### Transport
 * [[Play|Transport Actions]]
@@ -17,12 +17,12 @@
 * [[TrackPan]]
 * [[TrackPanWidth]]
 * [[TrackSelect]]
-* [[TrackUniqueSelect]]
+* [[TrackUniqueSelect|TrackSelect]]
+* [[TrackRangeSelect|TrackSelect]]
 * [[TrackVolume]]
 * [[TrackVolumeDB]]
 * [[TrackSolo]]
 * [[TrackMute]]
-* [[TrackRangeSelect]]
 * [[TrackRecordArm]]
 * [[TrackOutputMeter]]
 * [[TrackNameDisplay]]
