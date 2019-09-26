@@ -69,8 +69,9 @@
 ### Banking
 * [[TrackBank]]
 * [[TrackSendBank]]
-* [[PinSelectedTracks]]
-* [[UnpinSelectedTracks]]
+* [[PinSelectedTracks|Pinning]]
+* [[UnpinSelectedTracks|Pinning]]
+* [[TogglePin|Pinning]] 
 * [[ToggleScrollLink]]
 
 ### Paging  
@@ -89,8 +90,7 @@
 
 ### Unknown
 * [[SetScrollLink]] 
-* [[TimeDisplay]]
-* [[TogglePin]]  
+* [[TimeDisplay]] 
 * [[GlobalAutoMode]]
 
 ## Modifiers
