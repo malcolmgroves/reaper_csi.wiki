@@ -21,5 +21,6 @@ Also note, CSI is currently in alpha release, and as such, the syntax of the con
 * Examples
   * [Examples that come with the alpha download](https://stash.reaper.fm/v/36903/CSI%20alpha.zip)
   * [poetnprophet's Getting Started Video](https://youtu.be/T5IC-fuI0E8)
+  * [My configuration](https://github.com/malcolmgroves/reaper_csi)
 * Troubleshooting
   * [[Controller is unavailable after editing CSI Preferences]]
