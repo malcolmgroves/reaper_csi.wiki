@@ -8,7 +8,3 @@ GoZone allows us to "overlay" a new zone over the top of the current zones. Para
 
 See the page on [[Changing Zones|Zones#changing-zones]] for more details.
 
-## GoSubZone
-
-
-## ParentZone
