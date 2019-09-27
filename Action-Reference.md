@@ -80,7 +80,6 @@
 
 ### Zones
 * [[GoZone|Zone Actions]]
-* [[ParentZone|Zone Actions]]
 * [[NoAction]]
 
 ### Cycling
