@@ -2,18 +2,18 @@ As mentioned on the [[Installation]] page, the configuration of your CSI install
 
 Here's what mine looks like currently:
 ```
-Page HomePage FollowMCP NoSynchPages UseTrackColoring 75 255 166
-MidiSurface AlphaTrack 8 8 AlphaTrack.mst AlphaTrack UseZoneLink
-MidiSurface BCF2000Left 10 10 BCF2000.mst BCF2000Left UseZoneLink
-MidiSurface BCF2000Right 2 3 BCF2000.mst BCF2000Right UseZoneLink
-MidiSurface FCB1010 1 2 FCB1010.mst FCB1010 UseZoneLink
+Page "HomePage" FollowMCP NoSynchPages UseTrackColoring 75 255 166
+MidiSurface "AlphaTrack" 8 8 "AlphaTrack.mst" AlphaTrack UseZoneLink
+MidiSurface "BCF2000Left" 10 10 "BCF2000.mst" BCF2000Left UseZoneLink
+MidiSurface "BCF2000Right" 2 3 "BCF2000.mst" BCF2000Right UseZoneLink
+MidiSurface "FCB1010" 1 2 "FCB1010.mst" FCB1010 UseZoneLink
 ```
 
 The line starting with "Page" defines, funnily enough, a Page. In this case I have one called HomePage, which is set to follow the Master Control Panel (MCP). I need to dig into this more, but my understanding is that this let's me set up bankable tracks, so my 16 faders on my BCF2000's can bank across many more tracks in Reaper. The current 16 tracks that they are mapped to are tinted with the colour defined after UseTrackColoring. 
 
 All the lines that come after that, starting with MidiSurface, represent each of my control surfaces. IF we look at one of them:
 
-`MidiSurface FCB1010 1 2 FCB1010.mst FCB1010 UseZoneLink`
+`MidiSurface "FCB1010" 1 2 "FCB1010.mst" FCB1010 UseZoneLink`
 
 From left to right, this states that:
 * I have a control surface named FCB1010
