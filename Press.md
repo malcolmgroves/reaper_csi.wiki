@@ -9,7 +9,7 @@ where:
 
 ### Release Messages
 
-While the above is factually correct, the recommendations on including Release messages in your Press definitions has changed a couple of times during the Alpha. It seems to have settled now, so the recommendation from Geoff is that if your widget sends a release message in the MIDI Monitor, consider declaring two widgets for it. 
+While the above is factually correct, the recommendations on including Release messages in your Press definitions have changed a couple of times during the Alpha. It seems to have settled now, so the recommendation from Geoff is that if your widget sends a release message in the MIDI Monitor, consider declaring two widgets for it. 
 
 eg.
 
@@ -20,11 +20,6 @@ WidgetEnd
 
 Widget Shift_R
 	Press 90 46 7f 90 46 00
-WidgetEnd
-
-Widget Play
-	Press 90 5e 7f
-	FB_TwoState 90 5e 7f 90 5e 00
 WidgetEnd
 ```` 
 In the above example, the Shift widget has been declared without a Release message, and then declared a second time with a release message, and an _R suffix after the name.
