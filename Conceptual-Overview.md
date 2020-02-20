@@ -1,7 +1,7 @@
 ## Overview 
 The CSI Project aims to let you integrate your hardware control surfaces into Reaper with a much higher level of control than is possible out of the box. If you're prepared to put in the effort to customise your configuration, you should be able to integrate one or more control surfaces (Surfaces from now on) into a single virtual Surface.
 
-Right now it supports MIDI and OSC. So far I've only used the MIDI support, so this wiki focuses on that, but as I explore OSC more I'll update it. 
+It supports MIDI, OSC, and EuCon. So far I've only used the MIDI support, so this wiki focuses on that, but as I explore OSC more I'll update it. 
 
 ## High-level Concepts
 
