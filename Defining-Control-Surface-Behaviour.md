@@ -2,7 +2,7 @@ We define what behaviour should occur when particular widgets are pressed/turned
 
 If you remember in our [[CSI.INI]] file, for each surface we listed a number of things:
 
-`MidiSurface AlphaTrack 8 8 AlphaTrack.mst AlphaTrack UseZoneLink`
+`MidiSurface AlphaTrack 8 8 AlphaTrack.mst AlphaTrack UseZoneLink  NoAutoMapSends AutoMapFX NoAutoMapFXMenu NoAutoMapFocusedFX `
 
 In this example, the AlphaTrack.mst was where we defined what widgets were on the surface. The next item to the right, in this case AlphaTrack, is the name of a subdirectory in our Zones folder. Inside this subdirector, we should create whatever .zon files we want, that relate to the widgets on this surface. 
 
