@@ -80,13 +80,37 @@ Zone Home
 	OnTrackSelection MapSelectedTrackSendsToWidgets
 	OnTrackSelection MapSelectedTrackFXToMenu
 	IncludedZones
-		MasterButtons 
+		MasterButtons| 
 		Channel|1-8
 	IncludedZonesEnd
 ZoneEnd
 ````
 
 In this case I'll end up with Channe1 through Channel8 instantiated, and everywhere in the Channel Zone definition that you see the | character, it will get substituted the relevant value (1 through 8). 
+
+## Zones vs Template Zones
+Some zones, like the Channel and MasterButtons examples we just saw) are instantiated within a parent zone (Home in our example). These are referred to as Template Zones, and should be defined with just a pipe after their name. As we just saw, the actual number of them we want instantiated is specified when we use them inside the IncludedZone section. In our example, we'll conceptually end up with something like this:
+
+- Home  
+  - MasterButtons
+  - Channel1
+  - Channel2
+  - Channel3
+  - Channel4
+  - Channel5
+  - Channel6
+  - Channel7
+  - Channel8
+
+Note we didn't specify a number for MasterButtons, so we just get one. 
+
+Other Zones are instantiated stand-alone (ie. not included inside another zone). These can still use the | character, but for these we need to specify how many we want when we define them:
+
+````
+Zone "Send|1-8" 
+   ...
+ZoneEnd
+````   
 
 ## Naming Zones
 If your Zone name has a space in it, you'll need to wrap all references to it in quotes. I generally try and wrap them all in quotes, just so I don't have to think about it. 
