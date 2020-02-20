@@ -25,7 +25,7 @@ ZoneEnd
 Provided our [[CSI.INI]] and Widget definitions are setup correctly, this should allow us to control the Play button from our Surface.
 
 ## Naming Zones
-If your Zone name has a space in it, you'll need to wrap all references to it in quotes. I generally try and wrap them all in quotes, spaces or not, just so I don't have to think about it. 
+If your Zone name has a space in it, you'll need to wrap all references to it in quotes. Probably a good idea to wrap them all in quotes, spaces or not, just so you don't have to think about it. 
 
 
 ## A Slightly More Useful Example
