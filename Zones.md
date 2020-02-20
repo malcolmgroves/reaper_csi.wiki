@@ -33,7 +33,7 @@ If your Zone name has a space in it, you'll need to wrap all references to it in
 As great as it is to get that first action happening when you press a Surface button, let’s look at a slightly more interesting example. I might group a bunch of widgets together into a zone called MasterButtons, because the actions I am assigning to them are conceptually related:
 
 ````
-Zone MasterButtons
+Zone MasterButtons|
 	Track ToggleMapSelectedTrackFXMenu
 	Send ToggleMapSelectedTrackSends
 	Pan ToggleMapSelectedTrackFX
@@ -73,9 +73,7 @@ Zone Channel|
 ZoneEnd
 ````
 
-Note the syntactic shortcut here of using | after the name. In this case the control surface probably has a number of faders, so we really want this zone instantiated for each one. Instead of defining Channel1, Channel2, etc, we can use the | character instead.
-
-So where do we say how many copies of this Channel zone should be instantiated? Well, in this case we are using this as a Template Zone (see below), so we include it into another zone. At that point we specify how many we want. 
+Note the | character after the name. This indicates that it is a Template zone, meaning it will be instantiated as a child of another zone. 
 
 For example, here I'm defining some widget/action mappings in my Home zone, while also pulling in the MasterButtons and Channel zones from earlier:
 
@@ -90,10 +88,11 @@ Zone Home
 ZoneEnd
 ````
 
-In this case I'll end up with Channe1 through Channel8 instantiated, and everywhere in the Channel Zone definition that you see the | character, it will get substituted the relevant value (1 through 8). 
+Noitce with Template Zones, at the point we include them into the parent zone, we can decide how many instances we want. In the case of MasterButtons, we just want the one. However, for Channel, the control surface probably has a number of faders, so we really want one of these Channel zones instantiated for each one. Instead of defining Channel1, Channel2, etc, we can specify the number we want when we inlcude the zone.
 
-## Zones vs Template Zones
-Some zones, like the Channel and MasterButtons examples we just saw) are instantiated within a parent zone (Home in our example). These are referred to as Template Zones, and should be defined with just a pipe after their name. As we just saw, the actual number of them we want instantiated is specified when we use them inside the IncludedZone section. In our example, we'll conceptually end up with something like this:
+In this case we'll end up with Channe1 through Channel8 instantiated, and everywhere in the Channel Zone definition that you see the | character, it will get substituted the relevant value (1 through 8). 
+
+So conceptually, we'll end up with something like this:
 
 - Home  
   - MasterButtons
@@ -106,9 +105,10 @@ Some zones, like the Channel and MasterButtons examples we just saw) are instant
   - Channel7
   - Channel8
 
-Note we didn't specify a number for MasterButtons, so we just get one. 
+## Zones vs Template Zones
+We just discussed Template Zones and the nice shortcut of specifying a number range after we include it. 
 
-Other Zones are instantiated stand-alone (ie. not included inside another zone). These can still use the | character, but for these we need to specify how many we want when we define them:
+However we can also do this with stand-alone zones (ie, zones not instantiated as a child of another zone). We still use the | character, but for these we need to specify how many we want when we define them:
 
 ````
 Zone "Send|1-8" 
