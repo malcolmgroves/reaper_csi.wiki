@@ -62,4 +62,4 @@ There are also some modifiers that don't need to be defined in your .mst:
 * Toggle - does opposite of last press
 * Invert - on is off and off is on -- e.g. Reaper EQ FX bypass On means control surface EQ Active light should be Off
 * Hold - 1 second long press
-* Press - when a widget is declared as [[Press with a Release message|Press]], but you don't want the action to be re-done on release, modify it in the zone file with Press, rather than changing the MST to declare it with only a Press message. 
+ 
