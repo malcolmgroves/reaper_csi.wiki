@@ -29,11 +29,15 @@ Widget Alt
 WidgetEnd  
 ````     
 
-Now you can use them like this in any of your zone files:
+Now you can use them like this in any of your zone files, but for consistency, we should all put our modifiers in the "Buttons|" Zone, which is typically included in the "Home" Zone:
 
 ````   
-Zone Buttons
+Zone "Buttons|"
  	Shift Shift
+        Option Option
+        Control Control
+        Alt Alt
+
  	Save Reaper 40026
 	Shift+Save Reaper 40022
 
@@ -43,7 +47,7 @@ ZoneEnd
 ````    
 
 
-> Notice that I included the first line above (Shift Shift) to have the Shift modifier recognised in this Zone. Apparently I shouldn't need to do this. Modifiers are meant to be global to a page, and as long as they are defined in a zone somewhere in that page, they should be able to be used anywhere. However, I couldn't get mine to be recognised until I added this line into the zone. Try it without it, but if it doesn't seem to work, add this line in and see how you go. 
+> Modifiers are global to a page, and as long as they are defined in a zone somewhere in that page, they can be used anywhere.
 
 
 
