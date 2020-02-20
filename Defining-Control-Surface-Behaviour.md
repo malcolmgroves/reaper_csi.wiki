@@ -4,9 +4,11 @@ If you remember in our [[CSI.INI]] file, for each surface we listed a number of 
 
 `MidiSurface AlphaTrack 8 8 AlphaTrack.mst AlphaTrack UseZoneLink  NoAutoMapSends AutoMapFX NoAutoMapFXMenu NoAutoMapFocusedFX `
 
-In this example, the AlphaTrack.mst was where we defined what widgets were on the surface. The next item to the right, in this case AlphaTrack, is the name of a subdirectory in our Zones folder. Inside this subdirector, we should create whatever .zon files we want, that relate to the widgets on this surface. 
+In this example, the AlphaTrack.mst was where we defined what widgets were on the surface. 
 
-Note: You can put them all in one file, you can break them out in dozens of files, totally up to you. CSI will read in all the .zon files it finds in this subdirectory, so do whatever you find easier to manage. 
+The next item to the right, in this case 'AlphaTrack' is the name of a Zones folder. Inside this folder, we should create whatever .zon files we want that relate to the widgets on this surface. We can also use subfolders, and subfolders of subfolders and so on, in order to organize our .zon files.
+
+Note: You can put them all in one file, you can break them out in dozens of files, totally up to you. CSI will read in all the .zon files it finds in this folder, including all subfolders, so do whatever you find easier to manage. 
 
 Inside these .zon files, we can create as many [[Zones]] as we like, to map the widgets on this surface to the actions we want to trigger. As you'll see on [[that page|Zones]], we can also switch between currently active zones, compose zones out of other zones, etc. 
 
