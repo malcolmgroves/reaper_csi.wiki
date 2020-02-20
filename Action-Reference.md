@@ -105,8 +105,8 @@
 
 ## Reaper Actions
 ```    
-Button1 Reaper 40454    
-Button2 Reaper _0e5b196e7f67994bab6de09c49f05926    
-Button3 Reaper _SWSTL_SHOWALL     
+Button1 Reaper "40454"    
+Button2 Reaper "_0e5b196e7f67994bab6de09c49f05926"    
+Button3 Reaper "_SWSTL_SHOWALL"    
 ```
 Invokes the Reaper Action (custom or built in) specified by the ID in the argument
