@@ -73,7 +73,7 @@ Zone Channel|
 ZoneEnd
 ````
 
-Note the | character after the name. This indicates that it is a Template zone, meaning it will be instantiated as a child of another zone. 
+Note the | character after the name of the zone. This indicates that it is a Template zone, meaning it will be instantiated as a child of another zone. 
 
 For example, here I'm defining some widget/action mappings in my Home zone, while also pulling in the MasterButtons and Channel zones from earlier:
 
@@ -88,7 +88,8 @@ Zone Home
 ZoneEnd
 ````
 
-Noitce with Template Zones, at the point we include them into the parent zone, we can decide how many instances we want. In the case of MasterButtons, we just want the one. However, for Channel, the control surface probably has a number of faders, so we really want one of these Channel zones instantiated for each one. Instead of defining Channel1, Channel2, etc, we can specify the number we want when we inlcude the zone.
+## Zones vs Template Zones
+Notice with Template Zones, at the point we include them into the parent zone, we can decide how many instances we want. In the case of MasterButtons, we just want the one. However, for Channel, the control surface probably has a number of faders, so we really want one of these Channel zones instantiated for each one. Instead of defining Channel1, Channel2, etc, we can specify the number we want when we inlcude the zone.
 
 In this case we'll end up with Channe1 through Channel8 instantiated, and everywhere in the Channel Zone definition that you see the | character, it will get substituted the relevant value (1 through 8). 
 
@@ -105,10 +106,8 @@ So conceptually, we'll end up with something like this:
   - Channel7
   - Channel8
 
-## Zones vs Template Zones
-We just discussed Template Zones and the nice shortcut of specifying a number range after we include it. 
 
-However we can also do this with stand-alone zones (ie, zones not instantiated as a child of another zone). We still use the | character, but for these we need to specify how many we want when we define them:
+That's great for Template Zones, but we can also do this with stand-alone zones (ie, zones not instantiated as a child of another zone). We still use the | character, but for these we need to specify how many we want when we define them:
 
 ````
 Zone "Send|1-8" 
