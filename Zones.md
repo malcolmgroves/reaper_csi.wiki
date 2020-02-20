@@ -24,6 +24,10 @@ ZoneEnd
 
 Provided our [[CSI.INI]] and Widget definitions are setup correctly, this should allow us to control the Play button from our Surface.
 
+## Naming Zones
+If your Zone name has a space in it, you'll need to wrap all references to it in quotes. I generally try and wrap them all in quotes, just so I don't have to think about it. 
+
+
 ## A Slightly More Useful Example
 
 As great as it is to get that first action happening when you press a Surface button, let’s look at a slightly more interesting example. I might group a bunch of widgets together into a zone called MasterButtons, because the actions I am assigning to them are conceptually related:
@@ -35,10 +39,10 @@ Zone MasterButtons
 	Pan ToggleMapSelectedTrackFX
 	Shift+Pan GoZone Home
 	Plugin ToggleScrollLink
-        ChannelLeft TrackBank -1
-	ChannelRight TrackBank 1
-	BankLeft TrackBank -20
-	BankRight TrackBank 20
+        ChannelLeft TrackBank "-1"
+	ChannelRight TrackBank "1"
+	BankLeft TrackBank "-20"
+	BankRight TrackBank "20"
 	Rewind Rewind
 	FastForward FastForward
 	Stop Stop
@@ -55,7 +59,7 @@ Zone Channel|
 	DisplayUpper|  TrackNameDisplay
 	TrackTouch+DisplayUpper|  TrackVolumeDisplay
 	RotaryPush| GoZone PanWidth|
-	Rotary| TrackPan 0
+	Rotary| TrackPan "0"
 	RecordArm|  TrackRecordArm
 	Solo|  TrackSolo
 	Mute| TrackMute
@@ -111,9 +115,6 @@ Zone "Send|1-8"
    ...
 ZoneEnd
 ````   
-
-## Naming Zones
-If your Zone name has a space in it, you'll need to wrap all references to it in quotes. I generally try and wrap them all in quotes, just so I don't have to think about it. 
 
 ## Changing Zones
 We can also change which zones are active at the moment. Notice in my Channel zone definition above, the RotaryPush widgets are mapped to an Action called GoZone:
