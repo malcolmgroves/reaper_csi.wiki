@@ -13,7 +13,7 @@ The line starting with "Page" defines, funnily enough, a Page. In this case I ha
 
 All the lines that come after that, starting with MidiSurface, represent each of my control surfaces. If we look at one of them:
 
-`MidiSurface "FCB1010" 1 2 "FCB1010.mst" FCB1010 UseZoneLink`
+`MidiSurface "FCB1010" 1 2 "FCB1010.mst" FCB1010 UseZoneLink NoAutoMapSends AutoMapFX NoAutoMapFXMenu NoAutoMapFocusedFX`
 
 From left to right, this states that:
 * I have a control surface named FCB1010
