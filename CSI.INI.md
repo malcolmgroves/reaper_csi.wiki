@@ -9,7 +9,7 @@ MidiSurface "BCF2000Right" 2 3 "BCF2000.mst" BCF2000Right UseZoneLink NoAutoMapS
 MidiSurface "FCB1010" 1 2 "FCB1010.mst" FCB1010 UseZoneLink NoAutoMapSends AutoMapFX NoAutoMapFXMenu NoAutoMapFocusedFX
 ```
 
-The line starting with "Page" defines, funnily enough, a Page. In this case I have one called HomePage, which is set to follow the Master Control Panel (MCP). I need to dig into this more, but my understanding is that this let's me set up bankable tracks, so my 16 faders on my BCF2000's can bank across many more tracks in Reaper. The current 16 tracks that they are mapped to are tinted with the colour defined after UseTrackColoring. 
+The line starting with "Page" defines, funnily enough, a Page. In this case I have one called HomePage, which is set to follow the Master Control Panel (MCP) visibility. This let's me set up bankable tracks, so my 16 faders on my BCF2000's can bank across many more tracks in Reaper. TrackColoring is not currently implemented.
 
 All the lines that come after that, starting with MidiSurface, represent each of my control surfaces. If we look at one of them:
 
