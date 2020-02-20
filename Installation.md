@@ -8,7 +8,7 @@ The [zip](https://stash.reaper.fm/v/36903/CSI%20alpha.zip) that contains the CSI
 5. In Reaper go to Options>Preferences (or just Ctrl+P) (a new window will appear)
 6. Scroll down to the bottom and click on Control/OSC/web
 7. In the window click on "Add" (a new window will open)
-8. Click on the empty box beside "control surface mode" and select Control Surface Integrator (this will now show the setting for CSI)
+8. Click on the empty box beside "control surface mode" and select Control Surface Integrator (this will now show the setting for CSI).
 9. There are a number of Surfaces in the right hand panel -- they are examples -- you can delete them, but before you do, you might want to pick the Surface most like yours and click on Edit -- you can then get a feel for how things are set up.
 10. Click "Add Midi", "Add OSC", or "Add EuCon". -- see more detailed instructions for EuCon below.
 11. Select your midi in and midi out ports (however you have your surface plugged into your computer), or your Remote IP, OSC in port, and OSC out port (however your OSC device is configured).
@@ -25,4 +25,4 @@ You should now be able to turn a knob, push a button or move a fader and see the
 ## Notes:
 * The information entered in steps 9 through 12 are stored in CSI.ini in your CSI folder. Once you're comfortable, it's sometimes easier to edit this information directly in this file. 
 
-* For EuCon you also must add the reaper_surf_eucon dylib/dll to the same location as the reaper_csurf_integrator.dylib/dll, install the EuCon as above, and finally, step out to Control/OSC/web and Add EuCon.
+* For EuCon you also must add the reaper_csurf_eucon dylib/dll to the same location as the reaper_csurf_integrator.dylib/dll, install the EuCon as above, and finally, step out to Control/OSC/web and Add EuCon.
