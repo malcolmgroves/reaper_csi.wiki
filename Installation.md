@@ -24,3 +24,5 @@ You should now be able to turn a knob, push a button or move a fader and see the
 
 ## Notes:
 * The information entered in steps 9 through 12 are stored in CSI.ini in your CSI folder. Once you're comfortable, it's sometimes easier to edit this information directly in this file. 
+
+* For EuCon you also must add the reaper_surf_eucon dylib/dll to the same location as the reaper_csurf_integrator.dylib/dll, install the EuCon as above, and finally, step out to Control/OSC/web and Add EuCon.
