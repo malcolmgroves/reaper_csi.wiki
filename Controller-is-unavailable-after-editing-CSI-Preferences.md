@@ -1,3 +1,6 @@
+Is this still an issue with anyone ?
+
+
 ## Problem
 
 Initially the controller is working correctly under CSI. But as soon as changes are made in the CSI prefs (or the prefs are confirmed without a change!), the controller goes off-line and won't react anymore. 
