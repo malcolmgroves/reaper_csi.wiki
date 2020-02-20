@@ -21,7 +21,7 @@ From left to right, this states that:
 * It receives MIDI from Reaper on channel 2
 * The controls it contains are defined in a file called FCB1010.mst (see [[Defining Control Surface Capabilities]])
 * The zones it is part of are in a directory called FCB1010 under the Zones directory (see [[Defining Control Surface Behaviour]]
-* UseZoneLink means if you use GoZone "someZone" it will send GoZone "someZone" to all surfaces -- this allows you to spread out complex plugins across multiple surfaces -- each surface has a Zone named "someZone", sending GoZone "someZone" on any surface sends GoZone "someZone" to all surfaces.
+* UseZoneLink means if you use GoZone "someZone" it will send GoZone "someZone" to all surfaces -- this allows you to spread out complex plugins across multiple surfaces -- in this case, each surface has a Zone named "someZone", sending GoZone "someZone" on any surface sends GoZone "someZone" to all surfaces.
 * AutoMapFX [[MapFocusedFXToWidgets]]
 * AutoMapFocusedFX [[MapFocusedFXToWidgets]]
 * AutoMapFXMenu - TBD
