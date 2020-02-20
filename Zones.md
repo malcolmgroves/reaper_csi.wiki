@@ -50,7 +50,7 @@ ZoneEnd
 
 As another example, I might define a zone called Channels which collects all my track faders and related widgets into a single group, again because for me they are all related to controlling my tracks. 
 ````
-Zone Channel|1-8
+Zone Channel|
 	TrackNavigator
 	DisplayUpper|  TrackNameDisplay
 	TrackTouch+DisplayUpper|  TrackVolumeDisplay
@@ -69,9 +69,11 @@ Zone Channel|1-8
 ZoneEnd
 ````
 
-Note the syntactic shortcut here of using |1-8 after the name. In this case the control surface probably has 8 sets of faders, so this shortcut saves us from having to define each one individually. Everywhere in the Zone definition that you see the | character, it will get substituted the values from 1 to 8. 
+Note the syntactic shortcut here of using | after the name. In this case the control surface probably has a number of faders, so we really want this zone instantiated for each one. Instead of defining Channel1, Channel2, etc, we can use the | character instead.
 
-Lastly, I might compose those Zones together into my Home Zone, defining some widget/action mappings while also pulling in the MasterButtons and Channel zones from earlier:
+So where do we say how many copies of this Channel zone instantiated? Well, in this case we are using this as a Template Zone (see below), so we include it into another zone. At that point we specify how many we want. 
+
+For example, here I'm defining some widget/action mappings in my Home zone, while also pulling in the MasterButtons and Channel zones from earlier:
 
 ````
 Zone Home
@@ -83,6 +85,8 @@ Zone Home
 	IncludedZonesEnd
 ZoneEnd
 ````
+
+In this case I'll end up with Channe1 through Channel8 instantiated, and everywhere in the Channel Zone definition that you see the | character, it will get substituted the relevant value (1 through 8). 
 
 ## Naming Zones
 If your Zone name has a space in it, you'll need to wrap all references to it in quotes. I generally try and wrap them all in quotes, just so I don't have to think about it. 
