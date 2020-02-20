@@ -16,9 +16,9 @@ The [zip](https://stash.reaper.fm/v/36903/CSI%20alpha.zip) that contains the CSI
 13. "OK" everything.
 14. While still in Options|Preferences, if your device is Midi, go to MIDI Devices and make sure the Surfaces you wish to use with CSI are Disabled for both Input and Output. 
 
-Back on the main Reaper window, run the Reaper Action "CSI Learn Mode" to get the Learn Window.
+Back on the main Reaper window, run the Reaper Action "CSI Learn Mode" to get the Learn Mode Window.
 Click on "Monitor input from Surfaces". 
-Close the Learn Window.
+Close the Learn Mode Window.
 
 You should now be able to turn a knob, push a button or move a fader and see the ReaConsole window pop up to show you the message received by CSI. If so, we're now ready to start [[defining our control surface capabilities|Defining Control Surface Capabilities]] 
 
