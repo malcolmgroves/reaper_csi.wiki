@@ -23,4 +23,6 @@ From left to right, this states that:
 * The zones it is part of are in a directory called FCB1010 under the Zones directory (see [[Defining Control Surface Behaviour]]
 * UseZoneLink means if you use GoZone "someZone" it will send GoZone "someZone" to all surfaces -- this allows you to spread out complex plugins across multiple surfaces -- each surface has a Zone named "someZone", sending GoZone "someZone" on any surface sends GoZone "someZone" to all surfaces.
 * AutoMapFX [[MapFocusedFXToWidgets]]
-*AutoMap explained here: -- put link to mapping.
+* AutoMapFocusedFX [[ ]]
+
+
