@@ -84,6 +84,9 @@ Zone Home
 ZoneEnd
 ````
 
+## Naming Zones
+If your Zone name has a space in it, you'll need to wrap all references to it in quotes. I generally try and wrap them all in quotes, just so I don't have to think about it. 
+
 ## Changing Zones
 We can also change which zones are active at the moment. Notice in my Channel zone definition above, the RotaryPush widgets are mapped to an Action called GoZone:
 
