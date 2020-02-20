@@ -71,7 +71,7 @@ ZoneEnd
 
 Note the syntactic shortcut here of using | after the name. In this case the control surface probably has a number of faders, so we really want this zone instantiated for each one. Instead of defining Channel1, Channel2, etc, we can use the | character instead.
 
-So where do we say how many copies of this Channel zone instantiated? Well, in this case we are using this as a Template Zone (see below), so we include it into another zone. At that point we specify how many we want. 
+So where do we say how many copies of this Channel zone should be instantiated? Well, in this case we are using this as a Template Zone (see below), so we include it into another zone. At that point we specify how many we want. 
 
 For example, here I'm defining some widget/action mappings in my Home zone, while also pulling in the MasterButtons and Channel zones from earlier:
 
