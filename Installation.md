@@ -10,13 +10,13 @@ The [zip](https://stash.reaper.fm/v/36903/CSI%20alpha.zip) that contains the CSI
 7. In the window click on "Add" (a new window will open)
 8. Click on the empty box beside "control surface mode" and select Control Surface Integrator (this will now show the setting for CSI)
 9. There are a number of Surfaces in the right hand panel -- they are examples -- you can delete them, but before you do, you might want to pick the Surface most like yours and click on Edit -- you can then get a feel for how things are set up.
-10. Click "Add Midi" or "Add OSC".
+10. Click "Add Midi", "Add OSC", or "Add EuCon". -- see more detailed instructions for EuCon below.
 11. Select your midi in and midi out ports (however you have your surface plugged into your computer), or your Remote IP, OSC in port, and OSC out port (however your OSC device is configured).
 12. At this point you don't need to worry about the templates, best bet is to set them all as "MCU".
 13. "OK" everything.
 14. While still in Options|Preferences, if your device is Midi, go to MIDI Devices and make sure the Surfaces you wish to use with CSI are Disabled for both Input and Output. 
 
-Back on the main Reaper window, run the Reaper Action No-op (65535) to get the Learn Window.
+Back on the main Reaper window, run the Reaper Action "CSI Learn Mode" to get the Learn Window.
 Click on "Monitor input from Surfaces". 
 Close the Learn Window.
 
