@@ -9,8 +9,24 @@ where:
 
 ### Release Messages
 
-dd
+While the above is factually correct, the recommendations on including Release messages in your Press definitions has changed a couple of times during the Alpha. It seems to have settled now, so the recommendation from Geoff is that if your widget sends a release message in the MIDI Monitor, consider declaring two widgets for it. 
 
-### Notes:
-- If your Button only sends one message (ie. nothing when released) then leave the second message out. 
-- However, if it does send a message on release, it's best practice to include it, even if you don't want to map an action to the release. This way the .mst file represents the true capabilities of the surface, and you can use the [[Press Modifier|Modifiers#built-in-modifiers]] in your zone if you want to ignore the release in certain circumstances. 
+eg.
+
+````
+Widget Shift
+	Press 90 46 7f
+WidgetEnd
+
+Widget Shift_R
+	Press 90 46 7f 90 46 00
+WidgetEnd
+
+Widget Play
+	Press 90 5e 7f
+	FB_TwoState 90 5e 7f 90 5e 00
+WidgetEnd
+```` 
+In the above example, the Shift widget has been declared without a Release message, and then declared a second time with a release message, and an _R suffix after the name.
+
+This way, the user can use the single message version most of the time (given most actions ignore the release message anyway, and having unnecessary messages flying around is not great for performance). However, in those less frequent occasions where they need to do something on release, they can use Shift_R.  
