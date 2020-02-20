@@ -15,7 +15,7 @@ Widget RotaryPush8
 WidgetEnd
 
 Widget UpperButton1 
-    Press 90 20 7f  90 20 00
+    Press 90 20 7f
     FB_TwoState 90 20 7f  90 20 00
 WidgetEnd 
 
@@ -35,16 +35,14 @@ A few things to note:
 So for example, my UpperButton1 Widget is defined as:
 ```
 Widget UpperButton1 
-    Press 90 20 7f  90 20 00
+    Press 90 20 7f
     FB_TwoState 90 20 7f  90 20 00
 WidgetEnd 
 ```
 Which says this Widget is a combination of a:
-* Press MIDI Generator, which means:
-  * when pressed it will send the MIDI Message 90 20 7f 
-  * when released it will send the MIDI Message 90 20 00
+* Press MIDI Generator, which means when pressed it will send the MIDI Message 90 20 7f 
 * and a FB_TwoState Feedback Processor, which will:
-  * receive a MIDI Message of either 90 20 7f to 90 20 00 and display that to the user. In my case, this is displayed as an LED, where 90 20 7f represents the On state and 90 20 00 represents the Off state. 
+  * receive a MIDI Message of either 90 20 7f or 90 20 00 and display that to the user. In my case, this is displayed as an LED, where 90 20 7f represents the On state and 90 20 00 represents the Off state. 
 
 Whereas my RotaryPush8 widget is much simpler, using a Press Message Generator that sends only the MIDI Message 90 20 7f when it is pressed. Nothing on release, and no feedback.  
 ```
