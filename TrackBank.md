@@ -1,8 +1,8 @@
 When we have multiple faders set up to map to our tracks (such as we have in our [[Channel zone example in the Zones page|Zones#a-slightly-more-useful-example]], we may want to have buttons set up to bank left and right through the tracks in Reape using the TrackBank Action:
 
 ````
-LeftButton TrackBank -16 
-RightButton TrackBank +16
+LeftButton TrackBank "-16" 
+RightButton TrackBank "+16"
 ````
 
 The parameter (16 in the example above) indicates how may tracks left (-) or right (+) you'd like to shift.
