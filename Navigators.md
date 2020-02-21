@@ -1,4 +1,4 @@
-Navigators provide the context for the Actions triggered Within our Zone. 
+Navigators provide the context for the Actions triggered within our Zone. 
 
 For example, if we’ve got an Fader widget bound to the TrackVolume action, which track will it change the Volume on? The selected track? The Master Track? 
 
