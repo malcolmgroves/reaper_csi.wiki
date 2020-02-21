@@ -1,3 +1,6 @@
+GAW - This is superseded by GoZone and should be removed
+
+
 The TrackCycle Action allows you to define a number of Track Actions to be controlled by a single Surface element, and then cycle through them using another Surface element.  
 
 ## Syntax
