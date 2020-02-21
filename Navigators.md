@@ -1,5 +1,32 @@
-ToDo
+Navigators provide the context for the Actions triggered Within our Zone. 
 
-Just capturing a comment from Geoff for when I do this page:
+For example, if we’ve got an Fader widget bound to the TrackVolume action, which track will it change the Volume on? The selected track? The Master Track? 
 
-> Navigator in CSI really means context -- I've got a bunch of Widgets -- which track and index am I on again ?
+````
+Zone “MyWidgets|”
+    Fader TrackVolume
+EndZone
+````
+
+Well, the answer depends on which Navigator we associate with the Zone:
+
+````
+Zone “MyWidgets|”
+    SelectedTrackNavigator
+    Fader TrackVolume
+EndZone
+````
+
+Using the SelectedTrackNavigator will mean that the actions in that Zone act in the context of the currently selected track. Our Fader will change the selected track’s volume, TrackPan would alter that tracks Pan settings, etc.
+
+````
+Zone “MyWidgets|”
+    MasterTrackNavigator
+    Fader TrackVolume
+EndZone
+````
+
+Alternatively, using a MasterTrackNavigator means all those same actions act in the context of the Master Track. TrackVolume, TrackPan, etc will all affect the Master Track, regardless of which tracks are selected.
+
+##Available Navigators
+
