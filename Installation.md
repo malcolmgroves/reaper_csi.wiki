@@ -16,6 +16,7 @@ The [zip](https://stash.reaper.fm/v/36903/CSI%20alpha.zip) that contains the CSI
 13. At this point you don't need to worry about the templates, best bet is to set them all as "MCU".
 14. "OK" everything.
 15. While still in Options|Preferences, if your device is MIDI, go to MIDI Devices and make sure the Surfaces you wish to use with CSI are Disabled for both Input and Output. 
+16. It's a good idea to restart Reaper again at this point. This will allow any information in your .zon files to be read by the parser software.
 
 Back on the main Reaper window, run the Reaper Action "CSI Learn Mode" to get the Learn Mode Window.
 Click on "Monitor input from Surfaces". 
