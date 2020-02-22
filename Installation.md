@@ -4,7 +4,7 @@ The [zip](https://stash.reaper.fm/v/36903/CSI%20alpha.zip) that contains the CSI
 1. Find the Reaper resource path by running the Reaper Action: Show REAPER resource path in finder (or Windows equivalent). This is important as the folder may be different between different installs, Portable installs, etc.
 2. Close Reaper
 3. Put the CSI folder in the Reaper resource path.
-4. Put the reaper_csurf_integrator.dylib/dll (32 or 64 bit) in the folder named UserPlugins in the Reaper resource path.
+4. Put the reaper_csurf_integrator.dll (either 32 or 64 bit according to your Reaper installation) in the folder named UserPlugins in the Reaper resource path. Mac users must also put the .dylib file in the same folder.
 5. Start Reaper (hopefully it starts without any issues. If not you might have to install the Microsoft Visual C++ 2019 runtime [32bit](https://aka.ms/vs/15/release/VC_redist.x86.exe) | [64bit](https://aka.ms/vs/15/release/VC_redist.x64.exe)) 
 6. In Reaper go to Options>Preferences (or just Ctrl+P) (a new window will appear)
 7. Scroll down to the bottom and click on Control/OSC/web
