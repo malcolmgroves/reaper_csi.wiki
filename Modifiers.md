@@ -46,11 +46,19 @@ Zone "Buttons|"
 ZoneEnd
 ````    
 
+Additionally, any widget can be defined to act as a modifier...
+
+````   
+Zone "Buttons|"
+ 	Zoom Shift
+	Rewind 		Rewind
+	Shift+Rewind	Reaper 40042	//go to start of project
+ZoneEnd
+````   
+
+...In the above example, the Zoom widget was defined within the zone to act as the Shift modifier. That Shift modifier can then be combined with other widgets like the Rewind button to trigger additional actions. In this case, pressing Zoom+Rewind will return to the start of the project.
 
 > Modifiers are global to a page, and as long as they are defined in a zone somewhere in that page, they can be used anywhere.
-
-
-
 
 You can also combine them together, such as:
 
