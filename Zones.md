@@ -134,3 +134,25 @@ ZoneEnd
 This zone could of course jump to another zone, as you can see with the call to [[GoZone|Zone Actions]] Pan on the second last line. 
 
 This results in a very flexible system where can temporarily change certain control's behaviour in response to whatever widgets and/or [[Virtual Widgets]] we like.  
+
+## Adding Comments to Zones
+When triggering custom actions or using actions whose meanings may otherwise not be obvious, it's a good idea to add comments to your in your .zon files. CSI allows for two types of comments:
+
+1. / Lines that begin with a forward slash are completely ignored by CSI and are good for commenting sections of code
+2. // Trailing comments are preceeded by two forward slashes and can be used after an action in a .zon file
+
+Here is an example from a .zon file that uses both types of comments. First, the entire section is preceded by a comment using a single forward slash. Then, each of the automation modes is followed by a trailing comment identifying which mode is which.
+
+````
+/To make MCU Std mode work like MCU Cubase mode, I'm using F1-F5 on the X-Touch One for the automation modes.
+
+Zone "SelChannelButtons|"
+	SelectedTrackNavigator
+	F1 				TrackAutoMode 1 	//Read
+	F2 				TrackAutoMode 3 	//Write
+	F3 				TrackAutoMode 0 	//Trim
+	F4 				TrackAutoMode 2 	//touch
+	F5				TrackAutoMode 4 	//Latch
+
+ZoneEnd
+````
