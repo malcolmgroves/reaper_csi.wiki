@@ -1,4 +1,3 @@
-## FB_QConProXMasterVUMeter
 Use this widget for Qcon Pro X|iCON master meters. 
 
 If you have one of these surfaces, your widgets should look like this in the .mst:
