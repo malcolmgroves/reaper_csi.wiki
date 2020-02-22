@@ -12,6 +12,7 @@ In case you're still not sure about when to use [[Press]] versus AnyPress, try t
 2. Check the box to open the Input Monitor
 3. Press the button on your surface once
 
+Result: 
 ```` 
 If you see two messages like 90 2e **7f** and 90 2e **00**, then use a Press widget.
 
