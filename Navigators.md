@@ -3,7 +3,7 @@ Navigators provide the context for the Actions triggered within our Zone.
 For example, if we’ve got a Fader widget bound to the TrackVolume action, which track will it change the Volume on? The selected track? The Master Track? 
 
 ````
-Zone “MyWidgets|”
+Zone “MyWidgets”
     Fader TrackVolume
 EndZone
 ````
@@ -11,7 +11,7 @@ EndZone
 Well, the answer depends on which Navigator we associate with the Zone:
 
 ````
-Zone “MyWidgets|”
+Zone “MyWidgets”
     SelectedTrackNavigator
     Fader TrackVolume
 EndZone
@@ -20,7 +20,7 @@ EndZone
 Using the SelectedTrackNavigator will mean that the actions in that Zone act in the context of the currently selected track. Our Fader will change the selected track’s volume, TrackPan would alter that tracks Pan settings, etc.
 
 ````
-Zone “MyWidgets|”
+Zone “MyWidgets”
     MasterTrackNavigator
     Fader TrackVolume
 EndZone
