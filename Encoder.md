@@ -24,3 +24,5 @@ WidgetEnd
     *Use the CSI MIDI in monitor to see what's actually being sent.*     
     *If you see a single value being sent when you turn the control clockwise and another when the control is turned anti-clockwise, go with Encoder.*    
     *If you see a range of values sent when you turn the control (increasing in one direction, decreasing in the other) go with Fader7Bit.*    
+
+- Encoder "acceleration" is planned for a future CSI release, but does not yet exist as of February 21st, 2020.
