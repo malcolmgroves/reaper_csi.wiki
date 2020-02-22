@@ -49,3 +49,4 @@ Available navigators include:
 * SelectedTrackNavigator
 * TrackNavigator
 * MasterTrackNavigator
+* FocusedFxNavigator - See [[MapFocusedFXToWidgets]] for details
