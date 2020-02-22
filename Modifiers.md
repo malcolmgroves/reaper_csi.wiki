@@ -67,6 +67,8 @@ Shift+Control+Option+Alt+SomeButton SomeAction
 ````    
 etc., but note that Shift+Control is the same as Control+Shift
 
+**Tip:** If you've defined a Shift modifier, a quick press of that button will enter a latching mode where the Shift modifier will remain active until pressed again.
+
 ## Built-in Modifiers
 
 There are also some modifiers that don't need to be defined in your .mst:
