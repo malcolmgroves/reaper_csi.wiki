@@ -1,6 +1,22 @@
-A Message Generator that represents a control that communicates the relative change in its value. ie. it sends one value when it is increasing and one when it is decreasing.
+Encoders are typically referred to as "Endless Rotary" knobs (i.e. knobs with no absolute begin and end positions). While CSI typically requires the use of Fader7Bit widgets for traditional rotary knobs that communicate absolute start and end values, Encoders are different in that they communicate a relative change in value (i.e. it sends one value when it is increasing and one when it is decreasing).
 
-TODO
+CSI has two types of Encoder widgets: 1) Encoder, and 2) EncoderPlain. Determining which will work for better you may require some experimentation, but start with the standard Encoder widget and see how that works for you. If you find, for example, that the resolution is way too fine and you're turning a knob too much, try the EncoderPlain widget as an alternative.
+
+Here's an example of a typical MCU encoder widget in CSI.
+```
+Widget Rotary1
+	Encoder b0 10 7f
+	FB_Encoder b0 10 7f
+WidgetEnd
+```
+
+And here's an example of an EncoderPlain widget. Notice this device uses FB_Fader7Bit for feedback. Which feedback method works best may vary based on the surface and could require some trial and error.  
+```
+Widget Rotary1
+	EncoderPlain b0 00 7f
+	FB_Fader7Bit b0 00 00
+WidgetEnd
+```
 
 ### Notes:
 - When trying to decide if a Surface control should be represented using [[Fader7Bit]] or [[Encoder]], look at what values are actually being sent by the Surface. [[Fader7Bit]] expects an absolute value, whereas [[Encoder]] expects an increment/decrement value. See [this comment from MixMonkey on the forum](https://forum.cockos.com/showpost.php?p=2106087&postcount=2732):
