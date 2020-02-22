@@ -5,7 +5,7 @@ Message Generators allow you to define what MIDI messages the surface sends to C
 * [[Fader14Bit]] - like [[Fader7Bit]], but has a larger (or more fine grained) set of values.
 * [[Encoder]] - unlike the Faders, an Encoder sends a relative value (increase/decrease) 
 * EncoderPlain - See [[Encoder]] for details
-* AnyPress - Similar to [[Press]], but for surfaces which alternate between a press release message on one press, and a release message on second press
+* [[AnyPress]] - Similar to [[Press]], but for surfaces that alternate between a press release message on one press, and a release message on second press
 
 The general pattern here is to use the [[MIDI Monitor]] to observe what values are sent when your widget is manipulated. So for example, when I press one of the buttons on my controller I see this:
 
