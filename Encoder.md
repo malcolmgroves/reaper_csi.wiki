@@ -20,7 +20,7 @@ Widget Rotary1
 WidgetEnd
 ```
 
-**EncoderPlainReverse** is the third type. This is the same as EncoderPlain, but the direction is reversed. Hence the name. This was created because at least one surface, the MIDI Fighter Twister, results in inverted values when using EncoderPlain. In order to simplify the mapping and preventing the need to add an invert modifier to every .zon control, a third encoder type was created for encoders like these. 
+**EncoderPlainReverse** is the third type. This is the same as EncoderPlain, but the direction is reversed (hence the name). This was created because at least one surface, the MIDI Fighter Twister, results in inverted values when using EncoderPlain. In order to simplify the mapping and preventing the need to add an invert modifier to every .zon control, a third encoder type was created for encoders like these. 
 
 Here's the same widget, using EncoderPlainReverse instead:
 ```
