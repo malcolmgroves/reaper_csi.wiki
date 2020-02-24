@@ -1,8 +1,10 @@
-These are my notes on using the [CSI project for Reaper](https://forum.cockos.com/showthread.php?t=183143)
+This is the documentation project for the [CSI project for Reaper](https://forum.cockos.com/showthread.php?t=183143)
 
-This is not aimed at being exhaustive documentation. More that right now, figuring out how to do things involves trawling through nearly 200 pages of discussions, other people's examples and experimentation. So as I figure out ways of doing things, I'll document them here for future reference. 
+This started out as my random scribblings, but several people are now helping to fill out the docs, including [Geoff, the developer of CSI](https://forum.cockos.com/member.php?u=12770) and also [Funkybot](https://forum.cockos.com/member.php?u=5889).
 
-Also note, CSI is currently in alpha release, and as such, the syntax of the config files are in flux. I'll try to keep this page current, but no promises. If you find something out of date, either comment to let me know, or even better, edit the page and fix it. Comments/Corrections/Additions are very welcome. 
+That illustrious list could also include you! If you'd like to contribute to the docs, let me know either here or via PM on the Reaper forums. 
+ 
+Be aware, CSI is currently in alpha release (although beta is super close), and as such, the syntax of the config files could change. We'll try to keep this page current, but no promises. If you find something out of date, either comment to let us know, or even better, edit the page and fix it. Comments/Corrections/Additions are very welcome. 
 
 * [[Installation]]
   * [[CSI.INI]]
