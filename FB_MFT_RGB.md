@@ -20,3 +20,26 @@ Zone "Buttons|"
         Play Play { 0 25 255 0 189 255 }
 ZoneEnd
 ```` 
+
+Lastly, to save you the time and effort, here are approximations of the MIDI Fighter Twister Utility's color codes, adapted for use in CSI.
+
+```` 
+	               R	G	B
+Navy Blue	       0	75	255
+Dodger Blue	       0	145	255
+Deep Sky Blue	       0	215	255
+Aqua	               0	255	255
+Spring Green	       0	255	135
+Lime Green	       25	255	0
+Bright Green	       90	255	0
+Spring Bud	       165	255	0
+Yellow	               242	255	0
+Selective Yellow       255	188	0
+Safety Orange	       255	115	0
+Scarlet Red	       255	50	0
+Tarch Red	       255	0	80
+Hot Magenta	       255	0	225
+Magenta	               255	0	255
+Psychedelic Purple     240	0	255
+Electric Purple	       165	0	255
+```` 
