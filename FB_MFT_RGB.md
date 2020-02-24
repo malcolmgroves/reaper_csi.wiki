@@ -1,0 +1,22 @@
+This feedback processor allows you to send specific color values to the MIDI Fighter Twister (MFTwister for short).
+
+Let's say you've got a button widget called "Play" on your MFTwister, and it's at the address B1 0F 7F. You'd like RGB feedback to be sent to the MFTwister based on Reaper's playback state. To do that, setup your widget to look like this in the .mst file:
+
+```` 
+Widget Play
+    Press B1 0F 7F
+    FB_MFT_RGB B1 0F 7F
+WidgetEnd
+```` 
+
+The color values that get linked to a particular action get setup in the .zon file.
+
+Now, the MFTwister color settings are a little tricky. From Geoff, "the RGB table is such that any one colour (r, g, b) MUST be 0 AND any OTHER colour (r, g, b) MUST be 255 -- the third colour can vary in the range 1 - 255 or so -- the colour table is a bit quirky." So for any state (i.e. off/on), two of the 3 colors must be 0 and 255. 
+
+Here's an example that goes from deep blue (off), to light blue (on). Colors need to appear in siggly brackets following the action, and you should include a space after the first bracket and before the last on. The first 3 numbers in the brackets are the RGB values for the off state. The second 3 numbers are the RGB values for the on state.
+
+```` 
+Zone "Buttons|"
+        Play Play { 0 25 255 0 189 255 }
+ZoneEnd
+```` 
