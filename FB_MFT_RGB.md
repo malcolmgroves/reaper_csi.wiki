@@ -9,7 +9,7 @@ Widget Play
 WidgetEnd
 ```` 
 
-The color values that get linked to a particular action get setup in the .zon file.
+The color values that get linked to a particular action need to be setup in the .zon file.
 
 Now, the MFTwister color settings are a little tricky. From Geoff, "the RGB table is such that any one colour (r, g, b) MUST be 0 AND any OTHER colour (r, g, b) MUST be 255 -- the third colour can vary in the range 1 - 255 or so -- the colour table is a bit quirky." So for any state (i.e. off/on), two of the 3 colors must be 0 and 255. 
 
