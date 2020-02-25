@@ -1,0 +1,29 @@
+FocusedFXParam allows you to assign a control on your surface to the last touched plugin parameter. This can be a very fast way to assign plugin parameters to your surface without having to create an fx.zon in advance. This is very useful for quickly writing automation or tweaking a plugin parameter.
+
+For instance, let's say you already have Fader1 on your surface mapped to track volume, and you want to map Shift+Fader1 the last-touched FX parameter. Your .zon file might look like this...
+
+```` 
+Zone "Channel"
+        Fader1                  TrackVolume
+	Shift+Fader1 		FocusedFXParam
+ZoneEnd
+````
+
+Now, when you enable the Shift modifier, Fader1 will control the last touched plugin parameter. 
+
+Taking this a step furter, we can also use [[Zone changing|Zones#changing-zones]] to alternate between Fader 1 as controlling track volume in the Home zone (Shift+F1) or the FocusedFXParam in that zone (Shift+F2). That could be setup as shown below:
+```` 
+Zone "GlobalButtons|"
+	Shift+F1			GoZone Home
+	Shift+F2			GoZone FocusedFXParam
+ZonEnd
+
+Zone "Channel|"
+	TrackNavigator
+	Fader|  			TrackVolume
+ZoneEnd
+
+Zone "FocusedFXParam"
+         Fader1 FocusedFXParam
+ZoneEnd
+```` 
