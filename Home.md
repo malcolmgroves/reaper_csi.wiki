@@ -4,7 +4,7 @@ This started out as my random scribblings, but several people are now helping to
 
 That illustrious list could also include you! If you'd like to contribute to the docs, let me know either here or via PM on the Reaper forums. 
  
-Be aware, CSI is currently in alpha release (although beta is super close), and as such, the syntax of the config files could change. We'll try to keep this page current, but no promises. If you find something out of date, either comment to let us know, or even better, edit the page and fix it. Comments/Corrections/Additions are very welcome. 
+Be aware, CSI is in beta release, and as such, is still changing. We'll try to keep this page current, but no promises. If you find something out of date, either comment to let us know, or even better, edit the page and fix it. Comments/Corrections/Additions are very welcome. 
 
 * [[Installation]]
   * [[CSI.INI]]
@@ -25,4 +25,5 @@ Be aware, CSI is currently in alpha release (although beta is super close), and 
   * [poetnprophet's Getting Started Video](https://youtu.be/T5IC-fuI0E8)
   * [My configuration](https://github.com/malcolmgroves/reaper_csi)
 * Troubleshooting
-  * [[Controller is unavailable after editing CSI Preferences]]
+  * [[Controller is unavailable after editing CSI Preferences]
+* [Recent Doc Changes](/wiki/_history)
