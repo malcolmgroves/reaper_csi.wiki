@@ -10,7 +10,7 @@ Zone "Channel"
 ZoneEnd
 ````
 
-Now, when you enable the Shift modifier, Fader1 will control the last touched plugin parameter. If you want to change the parameter you're controlling, just use your mouse and move the next plugin parameter. Your surface will update to control the new parameter as long as you're still in Shift mode (or when you next hold down the shift modifier). **Tip:** a quick press of shift latches the shift modifier - very handy in this example.
+Now, when you enable the Shift modifier, Fader1 will control the last touched plugin parameter. If you want to change the parameter you're controlling, just use your mouse and move the next plugin parameter. Your surface will update to control the new parameter as long as you're still in Shift mode (or when you next hold down the shift modifier). **Tip:** a quick press of Shift latches the shift modifier - very handy in this example.
 
 Taking this a step furter, we can also use [[Zone changing|Zones#changing-zones]] to alternate between Fader 1 as controlling track volume in the Home zone (Shift+F1) or the FocusedFXParam in that zone (Shift+F2). Note: I'm using the Shift modifer plus the F1 and F2 widgets in the below example, but you could use any combination of modifiers and/or widgets. You'll also notice that a  [[Navigator|Navigators]]  is not required for FocusedFXParam to work.
 ```` 
