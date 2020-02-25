@@ -30,7 +30,7 @@ ZoneEnd
 ```` 
 
 ## FocusedFXParamNameDisplay and FocusedFXParamValueDisplay
-Now, building off the GoZone example above, let's say our surface has displays and now we want the upper display to show the Parameter name and lower display to show the parameter value whenever in the FocusedFX zone. FocusedFXParamNameDisplay and FocusedFXParamValueDisplay are designed to do just that. 
+Now, building off the GoZone example above, let's say our surface has displays and we want the upper display to show the Parameter Name and lower display to show the parameter value whenever the FocusedFXParam zone is active. FocusedFXParamNameDisplay and FocusedFXParamValueDisplay are designed to do just that. 
 
 ```` 
 Zone "FocusedFXParam"
