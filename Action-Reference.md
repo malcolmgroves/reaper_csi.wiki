@@ -53,6 +53,8 @@
 * [[MapTrackAndFXToWidgets]]
 * [[SetShowFXWindows]]
 * [[FocusedFXParam]]
+* [[FocusedFXParamNameDisplay|FocusedFXParam#focusedfxparamnamedisplay-and-focusedfxparamvaluedisplay]]
+* [[FocusedFXParamValueDisplay|FocusedFXParam#focusedfxparamnamedisplay-and-focusedfxparamvaluedisplay]]
 * [[FXNameDisplay]] 
 * [[FXParam]] 
 * [[FXParamRelative]] 
