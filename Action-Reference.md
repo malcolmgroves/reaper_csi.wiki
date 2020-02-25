@@ -52,6 +52,7 @@
 * [[MapSingleFXToWidgetsForTrack]]
 * [[MapTrackAndFXToWidgets]]
 * [[SetShowFXWindows]]
+* [[FocusedFXParam]]
 * [[FXNameDisplay]] 
 * [[FXParam]] 
 * [[FXParamRelative]] 
