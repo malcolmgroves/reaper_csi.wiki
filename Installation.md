@@ -1,4 +1,4 @@
-The [zip](https://stash.reaper.fm/v/36903/CSI%20alpha.zip) that contains the CSI files includes some basic install info in a README, but I've expanded this page based on posts in the forum:
+The [zip](https://stash.reaper.fm/v/38349/CSI%20beta.zip) that contains the CSI files includes some basic install info in a README, but I've expanded this page based on posts in the forum:
 
 
 1. Find the Reaper resource path by running the Reaper Action: Show REAPER resource path in finder (or Windows equivalent). This is important as the folder may be different between different installs, Portable installs, etc.
