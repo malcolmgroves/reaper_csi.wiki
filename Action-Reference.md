@@ -7,12 +7,6 @@
 * [[FastForward|Transport Actions]]
 * [[Record|Transport Actions]]
 
-### Master Track
-* [[MasterTrackVolume]]
-* [[MasterTrackOutputMeter]] 
-* [[MasterTrackTouch]]
-* [[MasterTrackUniqueSelect]]
-
 ### Tracks
 * [[TrackPan]]
 * [[TrackPanWidth]]
