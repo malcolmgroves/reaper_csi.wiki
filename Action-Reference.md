@@ -100,10 +100,9 @@
 * [[Option|Modifiers]]
 * [[Control|Modifiers]]
 * [[Alt|Modifiers]]
-* [[Hold|Modifiers]]
 * [[Toggle|Modifiers]]
 * [[Invert|Modifiers]]
-* [[Press|Modifiers]]
+
 
 
 ## Reaper Actions
