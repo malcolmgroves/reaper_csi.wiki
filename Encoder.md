@@ -4,6 +4,7 @@ One large benefit of encoders versus traditional Rotary knobs that would use a [
 
 As of February 23, 2020, CSI has three types of Encoder widgets: 1) Encoder, 2) EncoderPlain, and 3) EncoderPlainReverse. Determining which option is better for you may require some experimentation. but start with the standard Encoder widget and see how that works for you. If you find, for example, that the resolution is simply too fine and you're turning too much with very little response from the parameter, try the EncoderPlain widget as an alternative.
 
+## Encoder
 Here's an example of a typical MCU **Encoder** widget in CSI.
 ```
 Widget Rotary1
@@ -12,6 +13,7 @@ Widget Rotary1
 WidgetEnd
 ```
 
+## EncoderPlain
 And here's an example of an **EncoderPlain** widget. Notice this device uses FB_Fader7Bit for feedback. Which feedback method works best may vary based on the surface and could require some trial and error.  
 ```
 Widget Rotary1
@@ -20,6 +22,7 @@ Widget Rotary1
 WidgetEnd
 ```
 
+## EncoderPlainReverse
 **EncoderPlainReverse** is the third type. This is the same as EncoderPlain, but the direction is reversed (hence the name). This was created because at least one surface, the MIDI Fighter Twister, results in inverted values when using EncoderPlain. In order to simplify the mapping and preventing the need to add an invert modifier to every .zon control, a third encoder type was created for encoders like these. 
 
 Here's the same widget, using EncoderPlainReverse instead:
@@ -28,6 +31,19 @@ Widget Rotary1
 	EncoderPlainReverse b0 00 7f
 	FB_Fader7Bit b0 00 00
 WidgetEnd
+```
+
+## Mapping Stepped Parameters To Encoders
+Because encoders don't have absolute begin and end values like a fader, this presents challenges when mapping stepped FX Parameters to encoders. Example: an SSL BusCompressor has stepped attack parameters like: .1ms, .3ms, 1ms, 3ms, 10ms, 30ms. The knob will jump to those values with no in-between settings possible. For these types of controls, CSI needs to be told in the fx.zon file, where each parameter step. The lowest possible value is always 0.0, the highest possible value is always 1.0. 
+
+In this FX zone, there are 3 Character modes, whose parameter values correspond to 0.0, 0.5, and 1.0, there are 10 Ensemble options (which are .1 step apart), and bypass is a simple on/off toggle (either 0.0 or 1.0). So to make this work with our Encoder widgets in an fx.zon file, they need to be mapped in our .zon file as such:
+```
+Zone "VST: Sonsig Rev-A (Relab Development)"
+FocusedFXNavigator
+Encoder1 FXParam "3" "Character" [ 0.0 0.5 1.0 ]
+Encoder2 FXParam "4" "Ensemble" [ 0.0 0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 0.9 1.0 ]
+Encoder3 FXParam "0" "Bypass" [ 0.0 1.0 ]
+ZoneEnd
 ```
 
 
