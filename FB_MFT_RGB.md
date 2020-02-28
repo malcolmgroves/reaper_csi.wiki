@@ -21,6 +21,14 @@ Zone "Buttons|"
 ZoneEnd
 ```` 
 
+In this example, from an FX.zon, the MFTwister button will turn green when the effect is on, and red when bypassed. If you wanted green in the off state and red in the on state, you'd flip the order of the first-three numbers and second-three.
+````
+Zone "VST: AR-1 (Kush Audio)"
+FocusedFXNavigator 
+Toggle+Play FXParam "0" "Bypass" { 90 255 0 255 50 0 } 
+ZoneEnd
+```` 
+
 Lastly, to save you the time and effort, here are approximations of the MIDI Fighter Twister Utility's color codes, adapted for use in CSI.
 
 ```` 
