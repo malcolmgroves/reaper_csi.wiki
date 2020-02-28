@@ -34,7 +34,7 @@ WidgetEnd
 ```
 
 ## Mapping Stepped Parameters To Encoders
-Because encoders don't have absolute begin and end values like a fader, this presents challenges when mapping stepped FX Parameters to encoders. Example: an SSL BusCompressor has stepped attack parameters like: .1ms, .3ms, 1ms, 3ms, 10ms, 30ms. The knob will jump to those values with no in-between settings possible. For these types of controls, CSI needs to be told in the fx.zon file, where each parameter step. The lowest possible value is always 0.0, the highest possible value is always 1.0. 
+Because encoders don't have absolute begin and end values like a fader, this presents a challenge when mapping stepped FX Parameters to encoder widgets. What's a stepped parameter? Example: an SSL BusCompressor has stepped attack times: .1ms, .3ms, 1ms, 3ms, 10ms, 30ms. The knob will jump to those values with no in-between settings possible. For these types of controls, CSI needs to be told in the fx.zon file, where exactly each parameter step is located. The lowest possible value is always 0.0 and the highest possible value is always 1.0. 
 
 In this FX zone, there are 3 Character modes, whose parameter values correspond to 0.0, 0.5, and 1.0, there are 10 Ensemble options (which are .1 step apart), and bypass is a simple on/off toggle (either 0.0 or 1.0). So to make this work with our Encoder widgets in an fx.zon file, they need to be mapped in our .zon file as such:
 ```
@@ -46,6 +46,7 @@ Encoder3 FXParam "0" "Bypass" [ 0.0 1.0 ]
 ZoneEnd
 ```
 
+**Note:** When trying to determine the values, don't pay attention to what is displayed on the plugin's GUI. Example: a decay time of 2.4 seconds will **not** equal a parameter value of 2.4. One trick is to enter Write mode and begin creating automation data for the parameter you're trying to map, then clicking on the nodes and making note of where the parameter steps jump and what their real automation values are (remember: they will be between 0.0 and 1.0).
 
 ### Notes:
 - When trying to decide if a Surface control should be represented using [[Fader7Bit]] or [[Encoder]], look at what values are actually being sent by the Surface. [[Fader7Bit]] expects an absolute value, whereas [[Encoder]] expects an increment/decrement value. See [this comment from MixMonkey on the forum](https://forum.cockos.com/showpost.php?p=2106087&postcount=2732):
