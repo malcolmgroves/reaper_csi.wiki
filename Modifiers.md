@@ -73,6 +73,24 @@ etc., but note that Shift+Control is the same as Control+Shift
 
 There are also some modifiers that don't need to be defined in your .mst:
 
-* Toggle - does opposite of last press
-* Invert - on is off and off is on -- e.g. Reaper EQ FX bypass On means control surface EQ Active light should be Off
- 
+### Toggle
+The toggle modifier alternates between min and max values. This is useful for things like mapping buttons to effect bypass parameters such as:
+
+```` 
+Toggle+SomeButton FXParam 0 "Bypass"
+````    
+
+### Invert 
+Up is down, down is up, on is off, and off is on. Example: Reaper EQ FX bypass On means control surface EQ Active light should be Off.
+
+```` 
+Invert+SomeButton FXParam 16 "Bypass"
+```` 
+
+### Hold
+A one-second hold of a button will result in a different action. For instance, pressing the "Click" button toggles the metronome, but holding the Click button opens the metronome settings.
+
+```` 
+Click				Reaper 40364 		//Toggle metronome
+Hold+Click			Reaper 40363		//Show metronome settings
+````    
