@@ -88,7 +88,7 @@ Invert+SomeButton FXParam 16 "Bypass"
 ```` 
 
 ### Hold
-A one-second hold of a button will result in a different action. For instance, pressing the "Click" button toggles the metronome, but holding the Click button opens the metronome settings.
+A one-second hold of a button will result in a different action. For instance, pressing the "Click" button toggles the metronome, but holding the Click button opens the metronome settings. **Important:** for the Hold modifier to work, your button/widget must transmit release messages (otherwise, CSI will not be able to decipher between a hold and a button press). 
 
 ```` 
 Click				Reaper 40364 		//Toggle metronome
