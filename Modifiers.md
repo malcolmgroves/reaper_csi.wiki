@@ -96,7 +96,7 @@ Hold+Click			Reaper 40363		//Show metronome settings
 ````    
 
 ### Stepping Through Parameters
-If you want to step through a parameter using button presses, that can be done similar to how we can map [[Encoders|Encoder]] to stepped parameters. The VST parameters are in a range of 0 to 1, and can the parameter steps can be entered in brackets (with a space after the opening bracket and before the closing one).
+If you want to step through a parameter using button presses, that can be done similar to how we can map [[Encoders|Encoder]] to stepped parameters. The VST parameters are in a range of 0 to 1, and the parameter steps can be entered in brackets (with a space after the opening bracket and before the closing one).
 
 In this example, each "SomeButton" press will increment the tape type in IK Multimedia's Tape machines forward. And just to illustrate, when combined with a Shift modifier, you can increment the buttons in the opposite direction. 
 ```` 
