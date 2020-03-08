@@ -104,4 +104,6 @@ SomeButton FXParam "3" "TapeType" [ 0.0 0.33 0.67 1.0 ]
 Shift+SomeButton FXParam "3" "TapeType" [ 1.0 0.67 0.33 0.0 ] 
 ````
 
-Note: the parameter steps can be in any order you want!  You could group like items together, like if you had ValhallaVintage verbs and wanted all the hall modes next to one another. You could even skip steps: let's say there's a mode in a plugin you hate, you could leave that step out entirely!    
+The parameter steps can even be in any order you want!  You could group like items together, like if you had ValhallaVintage verbs and wanted all the hall modes next to one another. You could even skip steps: let's say there's a mode in a plugin you hate, you could leave that step out entirely!    
+
+Note: When incrementing steps upwards, CSI will return to the bottom of the list after the highest step. When incrementing downwards, CSI will stop at the bottom step. This behavior exists to prevent unwanted, potential jumps in volume. 
