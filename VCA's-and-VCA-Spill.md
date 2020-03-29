@@ -8,7 +8,7 @@ One common mixing workflow involves creating multiple VCA faders to control the 
 But let's say you've got your Drum VCA but you still want to tweak the relative levels of the kick and snare drums, how do you quickly make those tweak? You can use the VCA Spill feature of CSI to "spill out" the tracks feeding that VCA to the other channels on the surface, similar to opening and closing a folder.
 
 ## How to Use VCA's and VCA Spill
-The process is basically: 1) press a button to enable VCA mode, where your surface will only show VCA tracks, then 2) press a button to spill the selected VCA out to the rest of the surface.
+The process is basically: 1) press a button you've assigned on your surface to enable VCA mode, where your surface will only show VCA tracks, then 2) press another button to "spill" (expand) the tracks feeding a particular VCA fader out to the rest of the surface.
 
 ## ToggleVCAMode
 Use the CSI action ToggleVCAMode to only show VCA faders on your surface. All other types of tracks will be hidden. This is of course a toggle, so pressing the widget a second time will return to the full track view.
