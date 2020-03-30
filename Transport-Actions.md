@@ -14,8 +14,3 @@ They take no parameters, so if you want to map a Press widget to Play, you would
 `PlayButton Play`
 
 where PlayButton is the name of your widget. 
-
-##Notes
-* About the only thing at all tricky with these is if your Press widget also sends a message on release, you may find that it Plays when you press, and then stops playing as soon as you release. In this case, you can use the [[Press modifier|Modifiers#built-in-modifiers]] to ignore the release message:
-
-`Press+PlayButton Play`
