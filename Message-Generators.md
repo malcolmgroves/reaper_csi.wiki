@@ -17,6 +17,6 @@ The first line showed up when I pressed, the second one when I let go, so a reas
 
 `Press 90 5d 7f 90 5d 00`
 
-That said, please read the section on [Release Messages](Press#release-messages) for some guidance/recommendations.
+That said, please read the section on [[Press]] for some guidance/recommendations.
 
 
