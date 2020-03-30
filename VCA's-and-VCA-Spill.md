@@ -1,4 +1,4 @@
-CSI now offers the ability to spill VCA's onto your multi-fader surfaces. We won't get into how to create VCA's in Reaper other than to say there are plenty of videos and other resources on that topic like this one:
+CSI offers the ability to spill VCA's onto your multi-fader surfaces. We won't get into how to create VCA's in Reaper other than to say there are plenty of videos and other resources on that topic like this one:
 
 https://www.youtube.com/watch?v=JZzR7-KSQMU&t=333s
 
