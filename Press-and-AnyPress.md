@@ -12,17 +12,19 @@ where:
 Widget Play
 	Press 90 5e 7f
 WidgetEnd
+````
 
+The Play Widget has been declared without a Release message -- probably the most common definition type
+
+````
 Widget Shift
 	Press 90 46 7f 90 46 00
 WidgetEnd
 ````
 
-The Play Widget has been declared without a Release message -- probably the most common definition type
-
 The Shift Widget has been declared with a release message -- good for Shift/Option/Control/Alt, etc.
 
 
-Some Surface Buttons alternate their message sends, sending a press on the first Button press, and a release upon a subsequent Button press. For these stubborn units, AnyPress is just the ticket.
+Some Surface Buttons alternate their message sends, sending a Press on the first Button press, and a Release upon a subsequent Button press. For these stubborn units, AnyPress is just the ticket.
 
 AnyPress takes any Button message as a Press.
