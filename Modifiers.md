@@ -95,6 +95,15 @@ Click				Reaper 40364 		//Toggle metronome
 Hold+Click			Reaper 40363		//Show metronome settings
 ````    
 
+### TrackTouch
+Touching a Fader for the Track will result in a different action. For instance, the display shows the Track Pan normally, but when the Fader is touched the display shows the Track Volume. When the Fader is released, the Track Pan is again shown.
+
+```` 
+FaderTouch|  			TrackTouch
+DisplayLower| 			TrackPanDisplay
+TrackTouch+DisplayLower| 	TrackVolumeDisplay
+````    
+
 ### Stepping Through Parameters
 If you want to step through a parameter using button presses, that can be done similar to how we can map [[Encoders|Encoder]] to stepped parameters. The VST parameters are in a range of 0 to 1, and the parameter steps can be entered in brackets (with a space after the opening bracket and before the closing one).
 
