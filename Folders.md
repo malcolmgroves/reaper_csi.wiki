@@ -3,7 +3,7 @@ If you prefer to work with folders within Reaper, it's easy to create a [VCA](VC
 You'll be able to expand and collapse folders directly from your surface and toggle between seeing all tracks and a folder only view.
 
 ## Pre-Condition: Track Visibility on Surface Follows Mixer Control Panel
-For these features to work as expected, you'll need to ensure that whatever [Page](Conceptual-Overview#pages) you're working with in CSI is set where Track Visibility on Surface follows Mixer Control Panel. To find this setting:
+For these features to work as expected, you'll need to ensure that whatever [Page](Conceptual-Overview#pages) you're working with in CSI is setup so Track Visibility on Surface Follows the Mixer Control Panel. To find this setting:
 
 1. Open Reaper's Preferences
 2. Go to the Control/OSC/Web section
