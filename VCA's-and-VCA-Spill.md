@@ -2,7 +2,7 @@ CSI now offers the ability to spill VCA's onto your multi-fader surfaces. We won
 
 https://www.youtube.com/watch?v=JZzR7-KSQMU&t=333s
 
-## What is the VCA spill? 
+## What is VCA spill? 
 One common mixing workflow involves creating multiple VCA faders to control the levels of entire groups of tracks. For instance, you may have VCA faders for each of your orchestral sections, or maybe one for drums, another for bass tracks, another for guitars, lead vocals, background vocals, etc. VCA's can be a great way to manage projects with large track counts and simplify mixing by minimizing the visible number of channels on your control surface.
 
 But let's say you're mixing using VCA's and you've got your Drum VCA but you still want to tweak the relative levels of the kick and snare drums, how do you quickly make those tweaks? You can use the VCA Spill feature of CSI to "spill out" the tracks feeding that VCA to the other channels on the surface, similar to opening and closing a folder.
