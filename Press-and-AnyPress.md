@@ -1,4 +1,4 @@
-A Message Generator that represents a control that sends a message when pressed, and optionally sends another message when released. 
+Message Generators that send a message when pressed, and optionally send another message when released. 
 
 It's defined using the following syntax:     
 ````Press 90 5e 7f 90 5d 00````      
