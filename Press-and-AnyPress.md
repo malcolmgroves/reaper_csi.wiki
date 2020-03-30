@@ -1,6 +1,6 @@
 Message Generators that send a message when pressed, and optionally send another message when released. 
 
-It's defined using the following syntax:     
+Defined using the following syntax:     
 ````Press 90 5e 7f 90 5d 00````      
 
 where:
