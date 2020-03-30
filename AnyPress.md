@@ -1,1 +1,1 @@
-See [[Press and AnyPress]]
+See [[Press]]
