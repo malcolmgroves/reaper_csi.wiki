@@ -1,6 +1,7 @@
 Message Generators allow you to define what MIDI messages the surface sends to CSI:
 
-* [[Press]] - a simple generator that sends a single MIDI message on press, and optionally sends another message when released. Often, but not limited to, a button. AnyPress is similar to Press, but for surfaces that alternate between a press message on one press, and a release message on the second press.
+* [[Press]] - a simple generator that sends a single MIDI message on press, and optionally sends another message when released. Often, but not limited to, a button. 
+* AnyPress is similar to Press, see [[Press]] for details.
 * [[Fader7Bit]] - sends a MIDI message in a range specifying the current absolute value of the control. 
 * [[Fader14Bit]] - like [[Fader7Bit]], but has a larger (or more fine grained) set of values.
 * [[Encoder]] - unlike the Faders, an Encoder sends a relative value (increase/decrease) 
