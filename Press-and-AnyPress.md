@@ -1,7 +1,7 @@
 Message Generators that send a message when pressed, and optionally send another message when released. 
 
 Defined using the following syntax:     
-````Press 90 5e 7f 90 5d 00````      
+````Press 90 5e 7f 90 5e 00````      
 
 where:
 * 90 5e 7f is the message sent when the widget is pressed
