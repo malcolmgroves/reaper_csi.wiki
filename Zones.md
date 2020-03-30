@@ -78,7 +78,7 @@ Note the | character after the name of the zone. This indicates that it is a Tem
 For example, here I'm defining some widget/action mappings in my Home zone, while also pulling in the MasterButtons and Channel zones from earlier:
 
 ````
-Zone Home
+Zone "Home"
 	OnTrackSelection MapSelectedTrackSendsToWidgets
 	OnTrackSelection MapSelectedTrackFXToMenu
 	IncludedZones
