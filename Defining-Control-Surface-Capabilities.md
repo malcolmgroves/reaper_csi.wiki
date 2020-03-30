@@ -1,6 +1,11 @@
-If we want to use one or more Control Surfaces with CSI, we need to define what capabilities they have. ie. what controls they have on it (eg. buttons, faders, encoders, etc), what  feedback mechanisms they have (displays, lights, etc), etc. Note, this is nothing yet to do with what should happen when those buttons, etc are clicked, we're just defining the capabilities. 
+If we want to use one or more Control Surfaces with CSI, we need to define what capabilities they have. ie. what controls they have (eg. buttons, faders, encoders, etc), what  feedback mechanisms they have (displays, lights, etc), etc. 
 
-We define this in a file with a .mst extension. Beyond the .mst extension, the rest of the filename is up to you, but it makes sense for it to reflect the model of controller. So for a BCF2000 control surface, I'd have a BCF2000.mst file, for a Launchpad Mini, I'd probably have a LaunchpadMini.mst. 
+.mst files are for midi devices and are used in the following examples -- similarly, .ost files are for OSC devices -- see the CSI/Surfaces/OSC folder for OSC examples.
+
+Note, this is nothing yet to do with what should happen when those buttons, etc are clicked, we're just defining the capabilities. 
+
+
+We define these capabilities in a file with a .mst extension. Beyond the .mst extension, the rest of the filename is up to you, but it makes sense for it to reflect the model of controller. So for a BCF2000 control surface, I'd have a BCF2000.mst file, for a Launchpad Mini, I'd probably have a LaunchpadMini.mst. 
 
 Here's a snippet from one of my .mst files:
 
