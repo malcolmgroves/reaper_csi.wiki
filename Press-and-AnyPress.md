@@ -25,7 +25,7 @@ WidgetEnd
 The Shift Widget has been declared with a Release message -- good for Buttons you plan to use for Shift/Option/Control/Alt, etc.
 
 ### What is AnyPress ?
-Some Surface Buttons alternate their message sends, sending a Press on the first Button press, and a Release upon a subsequent Button press. For these stubborn units, AnyPress is just the ticket.
+Some Surface Buttons alternate their message sends, sending a Press on the first Button press, and a Release upon a subsequent Button press (aka latching). For these stubborn units, AnyPress is just the ticket.
 
 AnyPress takes any Button message as a Press.
 
