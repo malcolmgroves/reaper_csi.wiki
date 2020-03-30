@@ -22,7 +22,7 @@ Widget Shift
 WidgetEnd
 ````
 
-The Shift Widget has been declared with a release message -- good for Buttons you plan to use for Shift/Option/Control/Alt, etc.
+The Shift Widget has been declared with a Release message -- good for Buttons you plan to use for Shift/Option/Control/Alt, etc.
 
 
 Some Surface Buttons alternate their message sends, sending a Press on the first Button press, and a Release upon a subsequent Button press. For these stubborn units, AnyPress is just the ticket.
