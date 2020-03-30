@@ -100,6 +100,8 @@
 * [[Alt|Modifiers]]
 * [[Toggle|Modifiers]]
 * [[Invert|Modifiers]]
+* [[Hold|Modifiers]]
+* [[TrackTouch|Modifiers]]
 
 
 
