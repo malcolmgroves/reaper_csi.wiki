@@ -33,7 +33,7 @@ If your Zone name has a space in it, you'll need to wrap all references to it in
 As great as it is to get that first action happening when you press a Surface button, let’s look at a slightly more interesting example. I might group a bunch of widgets together into a zone called MasterButtons, because the actions I am assigning to them are conceptually related:
 
 ````
-Zone MasterButtons|
+Zone "MasterButtons|"
 	Track ToggleMapSelectedTrackFXMenu
 	Send ToggleMapSelectedTrackSends
 	Pan ToggleMapSelectedTrackFX
@@ -54,7 +54,7 @@ ZoneEnd
 
 As another example, I might define a zone called Channels which collects all my track faders and related widgets into a single group, again because for me they are all related to controlling my tracks. 
 ````
-Zone Channel|
+Zone "Channel|"
 	TrackNavigator
 	DisplayUpper|  TrackNameDisplay
 	TrackTouch+DisplayUpper|  TrackVolumeDisplay
@@ -82,8 +82,8 @@ Zone Home
 	OnTrackSelection MapSelectedTrackSendsToWidgets
 	OnTrackSelection MapSelectedTrackFXToMenu
 	IncludedZones
-		MasterButtons| 
-		Channel|1-8
+		"MasterButtons|" 
+		"Channel|1-8"
 	IncludedZonesEnd
 ZoneEnd
 ````
@@ -123,7 +123,7 @@ We can also change which zones are active at the moment. Notice in my Channel zo
 That is telling CSI to "overlay" that zone over the currently active zones. Any widgets used in the new PanWidth zone that were previously mapped in the currently active zones  will now trigger the actions defined in the PanWidth zone. Any that aren't used in the PanWidth zone will keep performing the actions they were before we triggered [[GoZone|Zone Actions]]. 
 
 ````
-Zone PanWidth|1-8
+Zone "PanWidth|1-8"
 	TrackNavigator
 	ParentZone Channel|
 	Rotary| TrackPanWidth 1
