@@ -13,6 +13,6 @@ Each Surface within your page is represented by 2 major pieces:
 
 * [[MST/OST file|Defining Control Surface Capabilities]]- the Surface Template file, which specifies the Surface's capabilities. ie. what elements it contains (eg. buttons, faders, encoders, lights, displays, etc), and what MIDI/OSC messages it sends and expects to receive.
 * [[Zone file|Defining Control Surface Behaviour]] - Zone files can define a couple of different behaviours:
-  * [[Controlling Reaper|Zones]] - how the Surface elements defined in the MST file are mapped to Actions
-  * [[Controlling Plugins| FX Zones]] - how the Surface elements defined in the MST file will map to parameters in you VST plugins
+  * [[Controlling Reaper|Zones]] - how the Surface elements defined in the MST/OST file are mapped to Actions
+  * [[Controlling Plugins| FX Zones]] - how the Surface elements defined in the MST/OST file will map to parameters in you VST plugins
 
