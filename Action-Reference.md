@@ -9,7 +9,11 @@
 
 ### Tracks
 * [[TrackPan]]
+* [[TrackPanPercent]]
 * [[TrackPanWidth]]
+* [[TrackPanWidthPercent]]
+* [[TrackPanLPercent]]
+* [[TrackPanRPercent]]
 * [[TrackSelect]]
 * [[TrackUniqueSelect|TrackSelect]]
 * [[TrackRangeSelect|TrackSelect]]
