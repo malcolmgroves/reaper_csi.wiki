@@ -92,7 +92,7 @@
 * [[ToggleVCAMode|VCA's-and-VCA-Spill#togglevcamode]]
 * [[TrackToggleVCASpill|VCA's-and-VCA-Spill#tracktogglevcaspill]]
 
-### Unknown
+### Other
 * [[SetScrollLink]] 
 * [[TimeDisplay]] 
 * [[EuConTimeDisplay]] 
