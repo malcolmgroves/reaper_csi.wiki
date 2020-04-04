@@ -95,6 +95,7 @@
 ### Unknown
 * [[SetScrollLink]] 
 * [[TimeDisplay]] 
+* [[EuConTimeDisplay]] 
 * [[GlobalAutoMode]]
 
 ## Modifiers
