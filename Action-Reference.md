@@ -32,6 +32,7 @@
 * [[TrackTouch]] 
 * [[TrackTouchControlled]] 
 * [[TrackAutoMode]]
+* [[CycleTrackAutoMode]]
 * [[SelectTrackRelative]]
 
 ### Track Sends
