@@ -9,5 +9,6 @@ Zone "Buttons|"
 	Touch 				TrackAutoMode 2 	//Touch
 	Write 				TrackAutoMode 3 	//Write
 	Latch				TrackAutoMode 4 	//Latch
+        Drop                            TrackAutoMode 5 	//LatchPreview
 ZoneEnd
 ```` 
