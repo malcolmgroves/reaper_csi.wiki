@@ -11,7 +11,11 @@ MidiSurface "FCB1010" 1 2 "FCB1010.mst" FCB1010 UseZoneLink NoAutoMapSends AutoM
 
 The line starting with "Page" defines, funnily enough, a Page. In this case I have one called HomePage, which is set to follow the Master Control Panel (MCP) visibility. This let's me set up bankable tracks, so my 16 faders on my BCF2000's can bank across many more tracks in Reaper. TrackColoring is not currently implemented.
 
-All the lines that come after that, starting with MidiSurface, represent each of my control surfaces. If we look at one of them:
+All the lines that come after that, starting with MidiSurface, represent each of my control surfaces. 
+
+The order in which they appear governs how the channels display. Suppose you had a surface with 8 Faders and an extender with 8 Faders. If the surface is listed first it gets 1-8 and the extender gets 9-16, If you put the extender first the extender gets 1-8 and the surface gets 9-16.
+
+Let's look look at one of them:
 
 `MidiSurface "FCB1010" 1 2 "FCB1010.mst" FCB1010 UseZoneLink NoAutoMapSends AutoMapFX NoAutoMapFXMenu NoAutoMapFocusedFX`
 
