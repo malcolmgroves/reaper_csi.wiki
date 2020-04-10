@@ -13,7 +13,7 @@ The line starting with "Page" defines, funnily enough, a Page. In this case I ha
 
 All the lines that come after that, starting with MidiSurface, represent each of my control surfaces. 
 
-The order in which they appear governs how the channels display. Suppose you had a surface with 8 Faders and an extender with 8 Faders. If the surface is listed first it gets 1-8 and the extender gets 9-16, If you put the extender first the extender gets 1-8 and the surface gets 9-16.
+The order in which the surfaces appear governs how the channels display. Suppose you had a surface with 8 Faders and an extender with 8 Faders. If the surface is listed first it gets 1-8 and the extender gets 9-16, If you put the extender first the extender gets 1-8 and the surface gets 9-16.
 
 Let's look look at one of them:
 
