@@ -16,7 +16,7 @@ Taking this a step furter, we can also use [[Zone changing|Zones#changing-zones]
 ```` 
 Zone "GlobalButtons|"
 	Shift+F1			GoZone Home
-	Shift+F2			GoZone aZoneThatMapsFocusedFXParamsTowidgets
+	Shift+F2			GoZone ZoneThatMapsFocusedFXParamsTowidgets
 ZonEnd
 
 Zone "Channel|"
@@ -24,7 +24,7 @@ Zone "Channel|"
 	Fader|  			TrackVolume
 ZoneEnd
 
-Zone "aZoneThatMapsFocusedFXParamsTowidgets"
+Zone "ZoneThatMapsFocusedFXParamsTowidgets"
          Fader1 FocusedFXParam
 ZoneEnd
 ```` 
@@ -33,7 +33,7 @@ ZoneEnd
 Now, building off the GoZone example above, let's say our surface has displays and we want the upper display to show the Parameter Name and lower display to show the parameter value whenever the FocusedFXParam zone is active. The FocusedFXParamNameDisplay and FocusedFXParamValueDisplay actions are designed to do just that. 
 
 ```` 
-Zone "aZoneThatMapsFocusedFXParamsTowidgets"
+Zone "ZoneThatMapsFocusedFXParamsTowidgets"
         Fader1 FocusedFXParam
 	DisplayUpper1 FocusedFXParamNameDisplay
 	DisplayLower1 FocusedFXParamValueDisplay
