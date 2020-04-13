@@ -98,6 +98,7 @@
 * [[TimeDisplay]] 
 * [[EuConTimeDisplay]] 
 * [[GlobalAutoMode]]
+* [[FixedTextDisplay]]
 
 ## Modifiers
 * [[Shift|Modifiers]]
