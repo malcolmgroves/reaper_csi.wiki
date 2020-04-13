@@ -67,7 +67,6 @@ Zone "Channel|"
 	Shift+Select|  TrackRangeSelect
 	Control+Select|  TrackSelect
 	Shift+Control+Select| TogglePin
-	Option+Select| TrackFolderDive
 	Fader|  TrackVolume
 	FaderTouch|  TrackTouch
 ZoneEnd
