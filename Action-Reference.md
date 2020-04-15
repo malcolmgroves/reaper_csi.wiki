@@ -99,6 +99,7 @@
 * [[EuConTimeDisplay]] 
 * [[GlobalAutoMode]]
 * [[FixedTextDisplay]]
+* [[FixedRGBColourDisplay]]
 
 ## Modifiers
 * [[Shift|Modifiers]]
