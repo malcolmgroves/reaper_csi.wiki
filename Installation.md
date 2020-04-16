@@ -1,11 +1,11 @@
 ## CSI Installation
 1. Find the Reaper resource path by running the Reaper Action: Show REAPER resource path in finder (or Windows equivalent). This is important as the folder may be different between different installs, Portable installs, etc.
-2. Close Reaper
+2. Close Reaper.
 3. Put the CSI folder in the Reaper resource path.
 4. **Windows:** Put the reaper_csurf_integrator.dll (either 32 or 64 bit according to your Reaper installation) in the folder named UserPlugins in the Reaper resource path. **Mac:** put the .dylib file in the same UserPlugins folder (requires Mac OS 10.12 or later).
 5. Start Reaper. 
-6. In Reaper go to Options>Preferences (or just Ctrl+P) (a new window will appear)
-7. Scroll down to the bottom and click on Control/OSC/web
+6. In Reaper go to Options>Preferences (or just Ctrl+P) (a new window will appear).
+7. Scroll down to the bottom and click on Control/OSC/web.
 8. In the window click on "Add" (a new window will open) and add Control Surface Integrator - if CSI is not visible, you might have to install the Microsoft Visual C++ 2019 runtime [32bit](https://aka.ms/vs/16/release/VC_redist.x86.exe) | [64bit](https://aka.ms/vs/16/release/VC_redist.x64.exe) and restart Reaper.
 9. Click on the empty box beside "control surface mode" and select Control Surface Integrator (this will now show the setting for CSI).
 10. There are a number of Surfaces in the right hand panel -- they are examples -- you can delete them, but before you do, you might want to pick the Surface most like yours and click on Edit -- you can then get a feel for how things are set up.
@@ -19,7 +19,7 @@ Back on the main Reaper window, run the Reaper Action "CSI Edit Mode" to get the
 Click on "Show Input from Surfaces" checkbox. 
 Close the Edit Mode Window.
 
-You should now be able to turn a knob, push a button or move a fader and see the ReaConsole window pop up to show you the message received by CSI. If so, we're now ready to start [[defining our control surface capabilities|Defining Control Surface Capabilities]] 
+You should now be able to turn a knob, push a button or move a fader and see the ReaConsole window pop up to show you the message received by CSI. If so, we're now ready to start [[defining our control surface capabilities|Defining Control Surface Capabilities]].
 
 ## Notes
 * The information entered in steps 9 through 12 are stored in CSI.ini in your CSI folder. Once you're comfortable, it's sometimes easier to edit this information directly in this file. 
