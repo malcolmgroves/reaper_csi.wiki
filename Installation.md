@@ -3,10 +3,10 @@
 2. Close Reaper
 3. Put the CSI folder in the Reaper resource path.
 4. **Windows:** Put the reaper_csurf_integrator.dll (either 32 or 64 bit according to your Reaper installation) in the folder named UserPlugins in the Reaper resource path. **Mac:** put the .dylib file in the same UserPlugins folder (requires Mac OS 10.12 or later).
-5. Start Reaper  - if CSI is not visible, you might have to install the Microsoft Visual C++ 2019 runtime [32bit](https://aka.ms/vs/16/release/VC_redist.x86.exe) | [64bit](https://aka.ms/vs/16/release/VC_redist.x64.exe) and restart Reaper. 
+5. Start Reaper. 
 6. In Reaper go to Options>Preferences (or just Ctrl+P) (a new window will appear)
 7. Scroll down to the bottom and click on Control/OSC/web
-8. In the window click on "Add" (a new window will open)
+8. In the window click on "Add" (a new window will open) and add Control Surface Integrator - if CSI is not visible, you might have to install the Microsoft Visual C++ 2019 runtime [32bit](https://aka.ms/vs/16/release/VC_redist.x86.exe) | [64bit](https://aka.ms/vs/16/release/VC_redist.x64.exe) and restart Reaper.
 9. Click on the empty box beside "control surface mode" and select Control Surface Integrator (this will now show the setting for CSI).
 10. There are a number of Surfaces in the right hand panel -- they are examples -- you can delete them, but before you do, you might want to pick the Surface most like yours and click on Edit -- you can then get a feel for how things are set up.
 11. Click "Add Midi", "Add OSC", or "Add EuCon". -- see more detailed instructions for EuCon below.
