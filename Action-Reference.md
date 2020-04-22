@@ -100,6 +100,7 @@
 * [[GlobalAutoMode]]
 * [[FixedTextDisplay]]
 * [[FixedRGBColourDisplay]]
+* [[ClearAllSolo]]
 
 ## Modifiers
 * [[Shift|Modifiers]]
