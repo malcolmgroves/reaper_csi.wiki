@@ -9,3 +9,5 @@ We don't have to define them in our MST files, as they are not coming from a con
 The Virtual Widgets currently defined are:
 * OnTrackSelection - fires when a track is selected in Reaper. 
 * OnFXFocus - fires when a VST plugin window receives focus in Reaper.
+* OnEuConFXAreaGainedFocus -- fires when the INSERTS is selected.
+* OnEuConFXAreaLostFocus -- fires when the INSERTS is deselected.
