@@ -4,6 +4,8 @@ One large benefit of encoders versus traditional Rotary knobs that would use a [
 
 In support the widest possible range of hardware encoders, CSI now allows users to customize which values their encoders transmit as well as define acceleration ranges for encoders that support it. EncoderPlain and EncoderPlainReverse can be considered legacy widgets and are best avoided.
 
+# Encoder Types
+
 ## MCU Encoder
 Here's an example of a typical MCU **Encoder** widget in CSI.
 ```
@@ -59,6 +61,44 @@ Widget Rotary1
 	FB_Fader7Bit b0 00 00
 WidgetEnd
 ```
+
+# Acceleration, Stepped Parameters, and Parameter Ranges
+If you've defined an encoder with acceleration based on one of the types above, CSI allows some customization as to when and how to apply acceleration in your .zon files. 
+
+## No Acceleration
+If you do not want to use any acceleration, and would rather rely on CSI's default values, just map your FX Parameter or CSI action to your encoder widget exactly like you normally would. No acceleration will be used.
+
+```
+Encoder1 FXParam 0
+```
+
+## Custom Acceleration Curves
+In this example, we've added a custom acceleration curve. To begin to understand this, consider that all parameters in CSI have a range from 0.0 to 1.0 (except for EuCon TrackVolume, but forget that one for now). So what we're seeing here is the range of change values (or "deltas") for the encoder acceleration you defined earlier in your widget. The slowest turn will result in a change of 0.001 (.1%) which is very fine, and the fastest turn you defined will result in a step change of 0.1 (or 10%). 
+
+What makes this so powerful is that you can completely adjust these values to fit your preference at a per-parameter basis. 
+
+```
+Encoder1 FXParam 0 [ (0.001,0.005,0.025,0.05,0.1) ]   
+```
+
+## No Acceleration, Custom Step Size
+Let's say you don't necessarily want acceleration for a particular parameter, but you do want to tweak the default CSI step size for a particular parameter. You can define how fine or coarse you want each tick of the encoder to be. In this case, we've changed the step size to 0.003 (or .3%).
+
+```
+Encoder1 FXParam 0 [ (0.003) ]
+```
+
+## Custom Parameter Ranges
+Now, let's say you do not want to map your encoder to the full range of a particular plugin. Instead, you want to limit the range to only the first 33% of the parameter's full range. Example: you have a compressor with a very wide range of time for attack and release and you've determined only the first third of the range is usable. You can now limit the parameter ranges in CSI with the below syntax.
+
+```
+Encoder1 FXParam 0 [ 0.0>0.33 ]
+```
+
+## Custom Parameter Range With Acceleration
+
+```
+FXParam 0 [ 0.0>0.7 (0.1,0.2,0.3,0.4,0.5) ]
 
 ## Mapping Stepped Parameters To Encoders
 Because encoders don't have absolute begin and end values like a fader, this presents a challenge when mapping stepped FX Parameters to encoder widgets. What's a stepped parameter? Example: an SSL BusCompressor has stepped attack times: .1ms, .3ms, 1ms, 3ms, 10ms, 30ms. The knob will jump to those values with no in-between settings possible. For these types of controls, CSI needs to be told in the fx.zon file, where exactly each parameter step is located. The lowest possible value is always 0.0 and the highest possible value is always 1.0. 
