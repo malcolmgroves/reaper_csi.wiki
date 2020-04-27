@@ -100,14 +100,14 @@ Encoder1 FXParam 0 [ (0.001,0.005,0.025,0.05,0.1) ]
 You can even combine the examples above. In this example, we're only using the first two-thirds of the parameter, but we're using our custom-defined step size of 0.003 (or .3%) per encoder tick.
 
 ```
-FXParam 0 [ 0.0>0.66 (0.003) ]
+Encoder1 FXParam 0 [ 0.0>0.66 (0.003) ]
 ```
 
 ## Custom Parameter Range With Acceleration
 Here's an example of how to limit the parameter range AND use a custom acceleration curve.
 
 ```
-FXParam 0 [ 0.0>0.66 (0.001,0.0025,0.033,0.05) ]
+Encoder1 FXParam 0 [ 0.0>0.66 (0.001,0.0025,0.033,0.05) ]
 ```
 
 # Stepped Parameters
