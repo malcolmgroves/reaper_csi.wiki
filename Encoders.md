@@ -62,7 +62,7 @@ Widget Rotary1
 WidgetEnd
 ```
 
-# Acceleration, Stepped Parameters, and Parameter Ranges
+# Custom Parameter Ranges, Step Sizes, and Acceleration
 If you've defined an encoder with acceleration based on one of the types above, CSI allows some customization as to when and how to apply acceleration in your .zon files. 
 
 ## Default Range, Default Step Size, Default Acceleration
