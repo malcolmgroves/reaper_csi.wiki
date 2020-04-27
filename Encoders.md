@@ -2,9 +2,9 @@ Encoders are typically referred to as "Endless Rotary" knobs (i.e. knobs with no
 
 One large benefit of encoders versus traditional Rotary knobs that would use a [[Fader7Bit]] widget, is that encoders typically allow for much higher resolution than 7bit MIDI.
 
-As of February 23, 2020, CSI has three types of Encoder widgets: 1) Encoder, 2) EncoderPlain, and 3) EncoderPlainReverse. Determining which option is better for you may require some experimentation. but start with the standard Encoder widget and see how that works for you. If you find, for example, that the resolution is simply too fine and you're turning too much with very little response from the parameter, try the EncoderPlain widget as an alternative.
+In support the widest possible range of hardware encoders, CSI now allows users to customize which values their encoders transmit as well as define acceleration ranges for encoders that support it. EncoderPlain and EncoderPlainReverse can be considered legacy widgets and are best avoided.
 
-## Encoder
+## MCU Encoder
 Here's an example of a typical MCU **Encoder** widget in CSI.
 ```
 Widget Rotary1
@@ -13,7 +13,34 @@ Widget Rotary1
 WidgetEnd
 ```
 
-## EncoderPlain
+## Non-MCU Encoders, No Acceleration
+In this example, the hardware encoder only transmits a value of 41 when rotated counter-clockwise (decrement, as noted by the < symbol), and only transmits a value of 01 when being rotated clockwise (increment, as noted by the > symbol). Use this syntax only if your hardware encoder transmits a single-value for clockwise and counter-clockwise turns. Because each surface may be different, replace the "41" and "01" messages with the correct values for your hardware.
+```
+Widget Rotary1
+	Encoder b0 10 7f [ < 41 > 01 ]
+	FB_Encoder b0 10 7f
+WidgetEnd
+```
+
+## Encoder With Defined Acceleration Steps
+Use this syntax when surface transmits different acceleration values for increment (CW) and decrement (CCW) turns. However, your surface may skip values (notice 48 and 49 are missing as are 08 09).
+```
+Widget Rotary1
+	Encoder b0 10 7f [ < 41 42 43 44 45 46 47 4a > 01 02 03 04 05 06 07 0a ]
+	FB_Encoder b0 10 7f
+WidgetEnd
+```
+
+## Encoders With a Continuous Acceleration Range*
+Your encoder transmits a continuous range of acceleration values between a defined start and end range with no breaks or jumps in the data. *Note: if there are any gaps in values your device transmits this could lead to a wonky acceleration parameter. Example if your device transmits 08, skips 09, and the next message is 0a, then CSI may not scale entirely as expected if 09 had been there.
+```
+Widget Rotary1
+	Encoder b0 10 7f [ < 41-4a > 01-0a ]
+	FB_Encoder b0 10 7f
+WidgetEnd
+```
+
+## EncoderPlain (Legacy)
 And here's an example of an **EncoderPlain** widget. Notice this device uses FB_Fader7Bit for feedback. Which feedback method works best may vary based on the surface and could require some trial and error.  
 ```
 Widget Rotary1
@@ -22,7 +49,7 @@ Widget Rotary1
 WidgetEnd
 ```
 
-## EncoderPlainReverse
+## EncoderPlainReverse  (Legacy)
 **EncoderPlainReverse** is the third type. This is the same as EncoderPlain, but the direction is reversed (hence the name). This was created because at least one surface, the MIDI Fighter Twister, results in inverted values when using EncoderPlain. In order to simplify the mapping and preventing the need to add an invert modifier to every .zon control, a third encoder type was created for encoders like these. 
 
 Here's the same widget, using EncoderPlainReverse instead:
