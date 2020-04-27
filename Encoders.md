@@ -65,11 +65,26 @@ WidgetEnd
 # Acceleration, Stepped Parameters, and Parameter Ranges
 If you've defined an encoder with acceleration based on one of the types above, CSI allows some customization as to when and how to apply acceleration in your .zon files. 
 
-## No Acceleration
-If you do not want to use any acceleration, and would rather rely on CSI's default values, just map your FX Parameter or CSI action to your encoder widget exactly like you normally would. No acceleration will be used.
+## Default Range, Default Step Size, Default Acceleration
+If you would rather rely on CSI's default values for encoders, just map your FX Parameter or CSI action to your encoder widget exactly like you normally would any CSI action. No acceleration will be used.
 
 ```
 Encoder1 FXParam 0
+```
+
+## Custom Parameter Ranges
+Now, let's say you do not want to map your encoder to the full range of a particular plugin. Instead, you want to limit the range to only the first 66% of the parameter's full range. Example: you have a compressor with a very wide range of time for attack and release and you've determined only the first two-thirds of the range is usable. You can now limit the parameter ranges in CSI with the below syntax.
+
+```
+Encoder1 FXParam 0 [ 0.0>0.7 ]
+```
+
+
+## Custom Step Size
+Let's say you don't necessarily want acceleration for a particular parameter, but you do want to tweak the default CSI step size for a particular parameter. You can define how fine or coarse you want each tick of the encoder to be. In this case, we've changed the step size to 0.003 (or .3%).
+
+```
+Encoder1 FXParam 0 [ (0.003) ]
 ```
 
 ## Custom Acceleration Curves
@@ -81,24 +96,21 @@ What makes this so powerful is that you can completely adjust these values to fi
 Encoder1 FXParam 0 [ (0.001,0.005,0.025,0.05,0.1) ]   
 ```
 
-## No Acceleration, Custom Step Size
-Let's say you don't necessarily want acceleration for a particular parameter, but you do want to tweak the default CSI step size for a particular parameter. You can define how fine or coarse you want each tick of the encoder to be. In this case, we've changed the step size to 0.003 (or .3%).
+## Custom Parameter Range With Custom Step Size
+You can even combine the examples above. In this example, we're only using the first two-thirds of the parameter, but we're using our custom-defined step size of 0.003 (or .3%) per encoder tick.
 
 ```
-Encoder1 FXParam 0 [ (0.003) ]
-```
-
-## Custom Parameter Ranges
-Now, let's say you do not want to map your encoder to the full range of a particular plugin. Instead, you want to limit the range to only the first 33% of the parameter's full range. Example: you have a compressor with a very wide range of time for attack and release and you've determined only the first third of the range is usable. You can now limit the parameter ranges in CSI with the below syntax.
-
-```
-Encoder1 FXParam 0 [ 0.0>0.33 ]
+FXParam 0 [ 0.0>0.66 (0.003) ]
 ```
 
 ## Custom Parameter Range With Acceleration
+Here's an example of how to limit the parameter range AND use a custom acceleration curve.
 
 ```
-FXParam 0 [ 0.0>0.7 (0.1,0.2,0.3,0.4,0.5) ]
+FXParam 0 [ 0.0>0.66 (0.001,0.0025,0.033,0.05) ]
+```
+
+# Stepped Parameters
 
 ## Mapping Stepped Parameters To Encoders
 Because encoders don't have absolute begin and end values like a fader, this presents a challenge when mapping stepped FX Parameters to encoder widgets. What's a stepped parameter? Example: an SSL BusCompressor has stepped attack times: .1ms, .3ms, 1ms, 3ms, 10ms, 30ms. The knob will jump to those values with no in-between settings possible. For these types of controls, CSI needs to be told in the fx.zon file, where exactly each parameter step is located. The lowest possible value is always 0.0 and the highest possible value is always 1.0. 
