@@ -24,7 +24,7 @@ Widget Rotary1
 WidgetEnd
 ```
 
-## Encoder With Defined Acceleration Steps
+## Encoder With Discrete Acceleration Steps
 Use this syntax when surface transmits different acceleration values for increment (CW) and decrement (CCW) turns. However, your surface may skip values (notice 48 and 49 are missing as are 08 09).
 ```
 Widget Rotary1
@@ -33,8 +33,9 @@ Widget Rotary1
 WidgetEnd
 ```
 
-## Encoders With a Continuous Acceleration Range*
-Your encoder transmits a continuous range of acceleration values between a defined start and end range with no breaks or jumps in the data. *Note: if there are any gaps in values your device transmits this could lead to a wonky acceleration parameter. Example if your device transmits 08, skips 09, and the next message is 0a, then CSI may not scale entirely as expected if 09 had been there.
+## Encoders With a Continuous Acceleration Range
+Your encoder transmits a continuous range of acceleration values between a defined start and end range with no breaks or jumps in the data. 
+
 ```
 Widget Rotary1
 	Encoder b0 10 7f [ < 41-4a > 01-0a ]
@@ -50,6 +51,8 @@ Widget Rotary1
 	FB_Fader7Bit b0 00 00
 WidgetEnd
 ```
+
+Note: if there are any gaps in values your device transmits this could lead to a wonky acceleration parameter. Example if your device transmits 08, skips 09, and the next message is 0a, then CSI may not scale entirely as expected if 09 had been there.
 
 ## EncoderPlainReverse  (Legacy)
 **EncoderPlainReverse** is the third type. This is the same as EncoderPlain, but the direction is reversed (hence the name). This was created because at least one surface, the MIDI Fighter Twister, results in inverted values when using EncoderPlain. In order to simplify the mapping and preventing the need to add an invert modifier to every .zon control, a third encoder type was created for encoders like these. 
