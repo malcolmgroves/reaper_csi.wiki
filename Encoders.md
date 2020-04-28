@@ -63,7 +63,7 @@ WidgetEnd
 ```
 
 # Custom Parameter Ranges, Deltas, and Acceleration
-If you've defined an encoder with acceleration based on one of the types above, CSI allows some customization as to when and how to apply acceleration in your .zon files. 
+CSI now also allows you to customize the parameter ranges for a given control, how quickly an encoder will step through a parameter (the delta), and even customize the acceleration curve for an encoder. All on a per-parameter basis!
 
 ## Default Range, Default Step Size, Default Acceleration
 If you would rather rely on CSI's default values for encoders, just map your FX Parameter or CSI action to your encoder widget exactly like you normally would any CSI action. No acceleration will be used.
