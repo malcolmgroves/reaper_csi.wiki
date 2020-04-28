@@ -76,7 +76,7 @@ Encoder1 FXParam 1 "Attack"
 Now, let's say you do not want to map your encoder to the full range of a particular plugin. Instead, you want to limit the range to only the first 66% of the parameter's full range. Example: you have a compressor with a very wide range of time for attack and release and you've determined only the first two-thirds of the range is usable. You can now limit the parameter ranges in CSI with the below syntax.
 
 ```
-Encoder1 FXParam 1  "Attack" [ 0.0>0.66 ]
+Encoder1 FXParam 1 "Attack" [ 0.0>0.66 ]
 ```
 
 
@@ -84,7 +84,7 @@ Encoder1 FXParam 1  "Attack" [ 0.0>0.66 ]
 Let's say you don't necessarily want acceleration for a particular parameter, but you do want to tweak how much each encoder tick changes the parameter value (i.e. the delta). You can define how fine or coarse you want each tick of the encoder to be. In this case, we've changed the step size to 0.003 (or .3%).
 
 ```
-Encoder1 FXParam 1  "Attack" [ (0.003) ]
+Encoder1 FXParam 1 "Attack" [ (0.003) ]
 ```
 
 ## Custom Acceleration Curves
