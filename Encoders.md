@@ -128,7 +128,7 @@ You can even create custom encoder acceleration values to work with stepped para
 Encoder1 FXParam  "4" "Ensemble" [ (20,15,12,6,3) 0.0 0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 0.9 1.0 ]
 ```
 
-Note: if your surface transmits 5 values for acceleration, the list in parenthesis should match up with 5 values. If your encoder transmits 9 acceleration values, the list in parenthesis should be 9 values long. This way the acceleration speed always corresponds to a value produced by the hardware.
+Note: if your surface transmits 5 values for acceleration, the list in parenthesis must have the same number of values values as your hardware. So if your encoder transmits 11 acceleration values, the list in parenthesis should be 11 values long, etc. This way the acceleration speed always corresponds to a value produced by the hardware. Copy and paste is your friend.
 
 # Additional Notes
 
