@@ -4,8 +4,8 @@ Message Generators allow you to define what MIDI messages the surface sends to C
 * AnyPress is similar to Press, see [[Press]] for details.
 * [[Fader7Bit]] - sends a MIDI message in a range specifying the current absolute value of the control. 
 * [[Fader14Bit]] - like [[Fader7Bit]], but has a larger (or more fine grained) set of values.
-* [[Encoder]] - unlike the Faders, an Encoder sends a relative value (increase/decrease) 
-* EncoderPlain - see [[Encoder]] for details
+* [[Encoders]] - unlike the Faders, an Encoder sends a relative value (increase/decrease) 
+* EncoderPlain - see [[Encoders]] for details
 * EncoderPlainReverse - for surfaces like MFT that send opposite sense inc/dec -- see [[Encoder]] for details
 
 
