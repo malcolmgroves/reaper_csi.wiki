@@ -44,7 +44,7 @@ WidgetEnd
 ```
 
 ## EncoderPlain (Legacy)
-And here's an example of an **EncoderPlain** widget. Notice this device uses FB_Fader7Bit for feedback. Which feedback method works best may vary based on the surface and could require some trial and error.  
+EncoderPlain has been depreciated and should be replaced in your .mst's with one of the encoder definitions above. This was a variation of the standard Encoder with much more coarse steps.
 ```
 Widget Rotary1
 	EncoderPlain b0 00 7f
@@ -52,10 +52,8 @@ Widget Rotary1
 WidgetEnd
 ```
 
-Note: if there are any gaps in values your device transmits this could lead to a wonky acceleration parameter. Example if your device transmits 08, skips 09, and the next message is 0a, then CSI may not scale entirely as expected if 09 had been there.
-
 ## EncoderPlainReverse  (Legacy)
-**EncoderPlainReverse** is the third type. This is the same as EncoderPlain, but the direction is reversed (hence the name). This was created because at least one surface, the MIDI Fighter Twister, results in inverted values when using EncoderPlain. In order to simplify the mapping and preventing the need to add an invert modifier to every .zon control, a third encoder type was created for encoders like these. 
+**EncoderPlainReverse** was developed for the MIDI Fighter Twister. It's basically the same as EncoderPlain, but the direction is reversed (hence the name). This has been depreciated by the encoder types above.
 
 Here's the same widget, using EncoderPlainReverse instead:
 ```
@@ -146,6 +144,8 @@ FXParam 0 [ (10,5,3,2,1)  0.0 0.25 0.5 0.75 1.0 ]
 ```
 
 # Additional Notes
+
+- Some encoders like the MIDI Fighter Twister or Behringer BCR-2000 may require a FB_Fader7Bit processor instead of FB_Encoder to work properly. If you're not getting feedback, or your encoder is otherwise not working, you may want to try FB_Fader7Bit.
 
 - When trying to determine the values, don't pay attention to what is displayed on the plugin's GUI. Example: a decay time of 2.4 seconds will **not** equal a parameter value of 2.4. One trick is to enter Write mode and begin creating automation data for the parameter you're trying to map, then clicking on the nodes and making note of where the parameter steps jump and what their real automation values are (remember: they will be between 0.0 and 1.0).
 
