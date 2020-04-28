@@ -66,7 +66,7 @@ WidgetEnd
 CSI now also allows you to customize the parameter ranges for a given control, how quickly an encoder will step through a parameter (the delta), and even customize the acceleration curve for an encoder. All on a per-parameter basis!
 
 ## Default Range, Default Step Size, Default Acceleration
-If you would rather rely on CSI's default values for encoders, just map your FX Parameter or CSI action to your encoder widget exactly like you normally would any CSI action. No acceleration will be used.
+If you would rather rely on CSI's default values for encoders, just map your FX Parameter or CSI action to your encoder widget exactly like you normally would any CSI action. The full 0.0 to 1.0 parameter range will be used, as will the default CSI delta, with absolutely no acceleration. 
 
 ```
 Encoder1 FXParam 1 "Attack" 
@@ -76,7 +76,7 @@ Encoder1 FXParam 1 "Attack"
 Now, let's say you do not want to map your encoder to the full range of a particular plugin. Instead, you want to limit the range to only the first 66% of the parameter's full range. Example: you have a compressor with a very wide range of time for attack and release and you've determined only the first two-thirds of the range is usable. You can now limit the parameter ranges in CSI with the below syntax.
 
 ```
-Encoder1 FXParam 1 [ 0.0>0.7 ] "Attack" 
+Encoder1 FXParam 1 [ 0.0>0.66 ] "Attack" 
 ```
 
 
