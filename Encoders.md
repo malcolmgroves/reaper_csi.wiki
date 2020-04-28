@@ -55,7 +55,6 @@ WidgetEnd
 ## EncoderPlainReverse  (Legacy)
 **EncoderPlainReverse** was developed for the MIDI Fighter Twister. It's basically the same as EncoderPlain, but the direction is reversed (hence the name). This has been depreciated by the encoder types above.
 
-Here's the same widget, using EncoderPlainReverse instead:
 ```
 Widget Rotary1
 	EncoderPlainReverse b0 00 7f
