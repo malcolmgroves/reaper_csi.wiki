@@ -45,24 +45,8 @@ Widget Rotary1
 WidgetEnd
 ```
 
-## EncoderPlain (Legacy)
-EncoderPlain has been depreciated and should be replaced in your .mst's with one of the encoder definitions above. This was a variation of the standard Encoder with much more coarse steps.
-```
-Widget Rotary1
-	EncoderPlain b0 00 7f
-	FB_Fader7Bit b0 00 00
-WidgetEnd
-```
-
-## EncoderPlainReverse  (Legacy)
-**EncoderPlainReverse** was developed for the MIDI Fighter Twister. It's basically the same as EncoderPlain, but the direction is reversed (hence the name). This has been depreciated by the encoder types above.
-
-```
-Widget Rotary1
-	EncoderPlainReverse b0 00 7f
-	FB_Fader7Bit b0 00 00
-WidgetEnd
-```
+## EncoderPlain and EncoderPlainReverse (Legacy)
+As of April 27, 2020, EncoderPlain and EncoderPlainReverse are being depreciated and should be replaced in your .mst's with one of the encoder definitions above. Please begin transitioning these widgets in your .mst files with one of the definitions above. 
 
 # Custom Parameter Ranges, Deltas, and Acceleration
 CSI now also allows you to customize the parameter ranges for a given control, how quickly an encoder will step through a parameter (the delta), and even customize the acceleration curve for an encoder. All on a per-parameter basis!
@@ -138,11 +122,13 @@ Encoder2 FXParam 4 "Ensemble" [ (12) 0.0 0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 0.9 1.0
 ```
 
 ## Using Acceleration With Stepped Parameters
-You can even mimic acceleration with stepped parameters. In the example blow, you see five-values in parenthesis, and five stepped values. How do these relate to each other? The first value in parenthesis is the number of encoder ticks required to move from step 1 to step 2 (10 ticks), the second value (5) is the number of encoder ticks to move from step 2 to step 3. The steps are the values defined outside of the parenthesis. 
+You can even create custom encoder acceleration values to work with stepped parameters. Looking at the below example, we see a list in parenthesis, followed by our traditional stepped parameters outside of the parenthesis. The values in the parenthesis relate to the encoder speed defined in your widget. So the slowest acceleration value will require 20 encoder ticks to move up or down to the next step, and fastest encoder acceleration will require 3 encoder ticks to move to the next parameter. 
 
 ```
-FXParam 0 [ (10,5,3,2,1)  0.0 0.25 0.5 0.75 1.0 ]
+Encoder1 FXParam  "4" "Ensemble" [ (20,15,12,6,3) 0.0 0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 0.9 1.0 ]
 ```
+
+Note: if your surface transmits 5 values for acceleration, the list in parenthesis should match up with 5 values. If your encoder transmits 9 acceleration values, the list in parenthesis should be 9 values long. This way the acceleration speed always corresponds to a value produced by the hardware.
 
 # Additional Notes
 
