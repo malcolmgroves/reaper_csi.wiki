@@ -21,8 +21,8 @@ Let's look look at one of them:
 
 From left to right, this states that:
 * I have a control surface named FCB1010
-* It sends MIDI into Reaper on channel 1
-* It receives MIDI from Reaper on channel 2
+* It sends MIDI into Reaper on port 1
+* It receives MIDI from Reaper on port 2
 * The controls it contains are defined in a file called FCB1010.mst (see [[Defining Control Surface Capabilities]])
 * The zones it is part of are in a directory called FCB1010 under the Zones directory (see [[Defining Control Surface Behaviour]]
 * UseZoneLink means if you use GoZone "someZone" it will send GoZone "someZone" to all surfaces -- this allows you to spread out complex plugins across multiple surfaces -- in this case, each surface has a Zone named "someZone", sending GoZone "someZone" on any surface sends GoZone "someZone" to all surfaces.
