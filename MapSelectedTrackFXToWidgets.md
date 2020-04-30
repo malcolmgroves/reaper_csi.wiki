@@ -23,8 +23,7 @@ To actually activate the FX Zone, we need to bind the MapSelectedTrackFXToWidget
 For example, this could be a button, as this example shows:
 
 ````
-Zone Channel|1-8 
-	TrackNavigator
+Zone Buttons| 
         ...
 	LowerButton| MapSelectedTrackFXToWidgets
         ...
