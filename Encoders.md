@@ -36,7 +36,7 @@ WidgetEnd
 ```
 
 ## Encoders With a Continuous Acceleration Range
-Your encoder transmits a continuous range of acceleration values between a defined start and end range with no breaks or jumps in the data. 
+Use this syntax when your encoder transmits a continuous range of acceleration values between a defined start and end range with no breaks or jumps in the data. 
 
 ```
 Widget Rotary1
