@@ -58,13 +58,13 @@ Note I said "as it is currently setup" just then. If you add another band to Rea
 
 ### Generating a Raw FX zon file
 
-Run the Reaper action "CSI Edit Mode".
-Check "Show Params when FX inserted"
-Insert the FX of interest
+* Run the Reaper action "CSI Edit Mode".
+* Check "Show Params when FX inserted"
+* Insert the FX of interest
 
 A window will open with a .zon file ready to go -- just add Navigator and Widgets.
 
-Note: Some FX and VSTi plugins will enable you to take a slight coffee break while waiting for the list of 2387 params to be generated.
+Note: Some FX and VSTi plugins will enable you to take a coffee break while waiting for the list of 2387 params to be generated.
 
 ## How to activate an FX Zone
 
