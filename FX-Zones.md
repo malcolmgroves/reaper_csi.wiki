@@ -73,5 +73,5 @@ So, now we have our zone, we need a way to activate it. With [[normal zones|Zone
 * [[Activate all the FX Zones for the currently selected track|MapSelectedTrackFXToWidgets]]
 * [[Activate the FX Zone for the currently selected/focused FX window|MapFocusedFXToWidgets]]
 
-You can of course mix and match these, activating some FX Zones when the track is selected, and others only when the FX Window is focused, but any one FX Zone can only be activated by one one or the other, not both.  
+You can of course mix and match these, activating some FX Zones when the track is selected, and others only when the FX Window is focused, but any one FX Zone can only be activated by one or the other, not both.  
 
