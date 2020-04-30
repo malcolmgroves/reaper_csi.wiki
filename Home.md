@@ -24,6 +24,4 @@ Be aware, CSI is in beta release, and as such, is still changing. We'll try to k
   * [Examples that come with the alpha download](https://stash.reaper.fm/v/38349/CSI%20beta.zip)
   * [poetnprophet's Getting Started Video](https://youtu.be/T5IC-fuI0E8)
   * [My configuration](https://github.com/malcolmgroves/reaper_csi)
-* Troubleshooting
-  * [[Controller is unavailable after editing CSI Preferences]]
 * [Recent Doc Changes](/malcolmgroves/reaper_csi/wiki/_history)
