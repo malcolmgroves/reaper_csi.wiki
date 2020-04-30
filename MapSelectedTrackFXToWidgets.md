@@ -23,14 +23,14 @@ To actually activate the FX Zone, we need to bind the MapSelectedTrackFXToWidget
 For example, this could be a button, as this example shows:
 
 ````
-Zone Buttons| 
+Zone "Buttons|" 
         ...
 	LowerButton| MapSelectedTrackFXToWidgets
         ...
 ZoneEnd
 ````  
 
-Another alternative would be to use one of our [[Virtual Widgets]], namely, ``OnTrackSelection``, which would mean that whenever a track was selected in Reaper, any FX on that track that had FX Zones defined would be activated (assuming of course they had been defined with the ``SelectedTrackNavigator`` as above)
+Another alternative would be to use one of the [[Virtual Widgets]], namely, ``OnTrackSelection``, which would mean that whenever a track was selected in Reaper, any FX on that track that had FX Zones defined would be activated (assuming of course they had been defined with the ``SelectedTrackNavigator`` as above)
 
 ### Notes:
 * Just remember to give yourself a way back to your Home Zone. A widget somewhere mapped to GoZone Home will let you exit the FX Zone when you're done and get back to controlling the rest of Reaper. 
