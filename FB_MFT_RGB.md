@@ -29,7 +29,7 @@ In this example, from an FX.zon, the MFTwister button will turn green when the e
 ````
 Zone "VST: AR-1 (Kush Audio)"
 FocusedFXNavigator 
-Toggle+ButtonB8 FXParam "0" "Bypass" { 90 255 0 255 50 0 } 
+Toggle+ButtonB8 FXParam 0 "Bypass" { 90 255 0 255 50 0 } 
 ZoneEnd
 ```` 
 
@@ -44,10 +44,10 @@ ButtonB2	FXParam 999 "Dummy" { 0 25 255 0 25 255 }
 ButtonB3	FXParam 999 "Dummy" { 0 25 255 0 25 255 }	
 ```` 
 
-Now, let's say I want the light to turn green under any mapped rotary encoders. You can use the same method as above, when combined with your normal widget action. Example: here, RotaryA2 is mapped to a stepped ratio control of a plugin. At the lowest ratio, the encoder rings don't light up. So how would I know that encoder is mapped to something? Well, I can might the light below it green, by doing the following:
+Now, let's say I want the light to turn green under any mapped rotary encoders. You can use the same method as above, when combined with your normal widget action. Example: here, RotaryA2 is mapped to a stepped ratio control of a plugin. At the lowest ratio, the encoder rings don't light up. So how would I know that encoder is mapped to something? Well, I can light the button below it green by doing the following:
 ```` 
 RotaryA2	FXParam 5 "Ratio"	[ 0.0 0.34 0.67 1.0 ] //these are the parameter steps not the colors
-ButtonA1	FXParam 999 "Dummy" { 90 255 0 90 255 0 }
+ButtonA2	FXParam 999 "Dummy" { 90 255 0 90 255 0 }
 ```` 
 
 ## FB_MFT_RGB Color Reference Table
