@@ -3,7 +3,7 @@ This feedback processor allows you to send specific color values to the **MIDI F
 Note: Within CSI, only the buttons on the MFTwister can be colored, not the encoder rings themselves. This means the below section will only be applicable to the button/press widgets. 
 
 ## Adding Color Feedback To Your Widgets in the .mst File
-Let's say you've got a button widget called ButtonA1 on your MFTwister, and it's at the address b1 00 7f. You'd like RGB feedback to be sent to the MFTwister based on Reaper's playback state. To do that, setup your widget to look like this in the .mst file:
+Let's say you've got a button widget called ButtonA1 on your MFTwister, and it's at the address b1 00 7f. If you would like to take control of the button color within CSI, you would first open the .mst file and setup your widget to use the following format:
 
 ```` 
 Widget ButtonA1
@@ -12,13 +12,14 @@ Widget ButtonA1
 WidgetEnd
 ```` 
 
-The color values that get linked to a particular action need to be setup in the .zon file.
+Do this for any buttons you would like to control the colors for. This just tells CSI that the colors for this button can be controlled within CSI. We will define the color values that get linked to a particular action in the .zon files so continue reading below.
 
 ## Adding Colors to Your .Zon Files/Actions
-Now, the MFTwister color settings are a little tricky. From Geoff, "the RGB table is such that any one colour (r, g, b) MUST be 0 AND any OTHER colour (r, g, b) MUST be 255 -- the third colour can vary in the range 1 - 255 or so -- the colour table is a bit quirky." So for any state (i.e. off/on), two of the 3 colors must be 0 and 255. 
+**Background:** the MFTwister color settings are a little tricky. From Geoff, "the RGB table is such that any one colour (r, g, b) MUST be 0 AND any OTHER colour (r, g, b) MUST be 255 -- the third colour can vary in the range 1 - 255 or so -- the colour table is a bit quirky." So for any state (i.e. off/on), two of the 3 colors must be 0 and 255. 
 
-Here's an example that goes from deep blue (off), to light blue (on). Colors need to appear in curly brackets following the action, and you should include a space after the first bracket and before the last on. The first 3 numbers in the brackets are the RGB values for the off state. The second 3 numbers are the RGB values for the on state.
+Following your action, colors must appear in curly brackets following the action and require a space after the first bracket and before the last one. The first 3 numbers in the brackets are the RGB values for the off state. The second 3 numbers are the RGB values for the on state.
 
+In this example, the color will change from deep blue (off), to light blue (on) based on the Playback state in Reaper.
 ```` 
 Zone "Buttons|"
         ButtonB8 Play { 0 25 255 0 189 255 }
