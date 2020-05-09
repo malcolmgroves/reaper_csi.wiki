@@ -24,7 +24,7 @@ WidgetEnd
 
 The Shift Widget has been declared with a Release message -- good for Buttons you plan to use for Shift/Option/Control/Alt, etc.
 
-## When to Declare Release Messages?
+### When to Declare Release Messages?
 The current recommendation is to only declare release messages for buttons you plan on using as Shift, Alt, Ctrl, or Option modifiers. For all other press widgets, including a release modifier can result in a double triggering of an action (e.g. Reaper and FX.zon actions) and is therefore not recommended.
 
 ### What is AnyPress ?
