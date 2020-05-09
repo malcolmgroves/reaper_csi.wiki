@@ -3,7 +3,7 @@ This feedback processor allows you to send specific color values to the **MIDI F
 Note: Within CSI, only the buttons on the MFTwister can be colored, not the encoder rings themselves. This means the below section will only be applicable to the button/press widgets. 
 
 ## Adding Color Feedback To Your Widgets in the .mst File
-Let's say you've got a button widget called ButtonA1 on your MFTwister, and it's at the address B1 0F 7F. You'd like RGB feedback to be sent to the MFTwister based on Reaper's playback state. To do that, setup your widget to look like this in the .mst file:
+Let's say you've got a button widget called ButtonA1 on your MFTwister, and it's at the address b1 00 7f. You'd like RGB feedback to be sent to the MFTwister based on Reaper's playback state. To do that, setup your widget to look like this in the .mst file:
 
 ```` 
 Widget ButtonA1
