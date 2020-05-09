@@ -1,4 +1,4 @@
-This feedback processor allows you to send specific color values to the MIDI Fighter Twister (MFTwister for short).
+This feedback processor allows you to send specific color values to the **MIDI Fighter Twister** (MFTwister for short), and the information in this page is only applicable to this device.
 
 Note: Within CSI, only the buttons on the MFTwister can be colored, not the encoder rings themselves. This means the below section will only be applicable to the button/press widgets. 
 
