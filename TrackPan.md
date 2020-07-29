@@ -1,10 +1,11 @@
 ## TrackPan
+Here is the basic syntax TrackPan assigned to a single Rotary parameter...
 
 ```
 	Rotary			TrackPan "0"
 ```
 
-Here is the basic syntax TrackPan assigned to a single Rotary parameter. Notice the number after TrackPan...
+Now, notice the number after TrackPan...
 
 The numbers are for the LED ring displays on the MCU style encoders:
 
