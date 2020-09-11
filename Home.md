@@ -1,4 +1,10 @@
-This is the documentation project for the [CSI project for Reaper](https://forum.cockos.com/showthread.php?t=183143)
+This is the **OLD** documentation project for the [CSI project for Reaper](https://forum.cockos.com/showthread.php?t=183143). Today I migrated it in total to the [official github repo for CSI](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki). 
+
+Everything that was here is now over there, including all the history. I'll delete this one eventually as it will fall further and further out of date. 
+
+
+***
+  
 
 This started out as my random scribblings, but several people are now helping to fill out the docs, including [Geoff, the developer of CSI](https://forum.cockos.com/member.php?u=12770) and also [Funkybot](https://forum.cockos.com/member.php?u=5889).
 
